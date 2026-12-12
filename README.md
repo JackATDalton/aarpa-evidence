@@ -27,6 +27,7 @@ See `data/README.md` for field definitions, units, source links, and cautions. R
 - `research/`: the AARPA essay research index and 26 topic notes, plus relevant analysis code and data documentation.
 - `data/nhmrc/`: normalized career-stage outcomes and grant amounts with sources.
 - `data/rd-spend/`: R&D support series and source files/links where available.
+- `data/inventor-mobility/`: machine-readable outputs and a reproducible pipeline for the WIPO and PatentsView inventor-mobility claims.
 - `rd-review/`: reproducible SERD published-submission analysis and public-safe data exports.
 
 Third-party submissions and their full text are not redistributed here. The SERD data links to the public consultation records. Source documents remain subject to their respective rights and publication conditions.

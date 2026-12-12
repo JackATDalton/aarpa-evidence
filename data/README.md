@@ -13,3 +13,7 @@ The source research notes have uneven year coverage. A missing year or grant lev
 ## SERD consultation
 
 See `../rd-review/README.md`. The public-safe exports include one row per published submission, source URLs, code classifications, and the source manifest. The 79 unpublished submissions are not included.
+
+## Inventor mobility
+
+See `inventor-mobility/README.md` for the 1981–2020 window series, 2001–10 WIPO records, sources, definitions, and replication instructions. It includes ready-to-plot CSV outputs. The PatentsView input archives are large and excluded; a pinned download/checksum script is provided.
