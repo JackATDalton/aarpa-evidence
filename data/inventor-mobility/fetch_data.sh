@@ -8,8 +8,10 @@
 #
 # Total download ~753 MB (unzipped ~2.6 GB; the script never unzips to disk).
 set -euo pipefail
-DEST="${1:-data}"
+SCRIPT_DIR="$(cd -- "$(dirname -- "$0")" && pwd)"
+DEST="${1:-$SCRIPT_DIR/inputs}"
 mkdir -p "$DEST"
+DEST="$(cd -- "$DEST" && pwd)"
 cd "$DEST"
 
 BASE="https://s3.amazonaws.com/data.patentsview.org/download"
@@ -24,4 +26,4 @@ fetch 20250506204540 g_application              #  69,355,196 bytes
 fetch 20250506204511 g_inventor_disambiguated   # 681,332,582 bytes
 
 echo "Verifying checksums ..."
-shasum -a 256 -c ../checksums.sha256
+shasum -a 256 -c "$SCRIPT_DIR/checksums.sha256"

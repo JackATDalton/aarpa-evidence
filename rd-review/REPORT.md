@@ -40,4 +40,4 @@ Case-insensitive whole-word matches include ARPA-E and ARPA-H. Counts include at
 | 437 | University of Newcastle |  | Yes |  |
 | 472 | John Cleeland |  | Yes |  |
 
-See `data/submissions.csv` for all submissions. Matching and proposal classification tables are included in `data/`. Source: https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/list
+See [`data/submissions.csv`](data/submissions.csv) for all published records. Matching and proposal classification tables are included in [`data/`](data/). Source: [published consultation submissions](https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/list).
