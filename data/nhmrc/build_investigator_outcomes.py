@@ -47,6 +47,7 @@ FUNDING_LABELS = {
 }
 FACTSHEET_2022 = "NHMRC-2022-Investigator-Grants-factsheet.pdf"
 SNAPSHOT_2025 = Path(__file__).resolve().parent / "nhmrc_2025_snapshot_transcribed.csv"
+WORKBOOKS = Path(__file__).resolve().parent / "workbook_outcomes.csv"
 # Printed on the 2025 snapshot: totals, and share of grants awarded by level.
 SNAPSHOT_2025_TOTALS = (1715, 229)
 SNAPSHOT_2025_SHARES = {"EL1": 33.2, "EL2": 19.2, "L1": 13.5, "L2": 14.0, "L3": 20.1}
@@ -160,6 +161,25 @@ def main(src: Path, out: Path):
     for year, code, apps, funded in snapshot_2025():
         add(rows, year, code, apps, funded,
             "NHMRC (2025), 2025 Investigator Grants Outcomes snapshot (chart, transcribed)")
+
+    # Cross-check against NHMRC's own workbooks and take funding amounts from them.
+    wb = {(int(r["round"]), r["level"]): r for r in csv.DictReader(open(WORKBOOKS))}
+    for (year, code), w in wb.items():
+        apps, funded, amt = int(w["applications"]), int(w["funded"]), int(w["funding_awarded_aud"])
+        if code == "L1-L3":  # 2019: NHMRC's workbook reports Leadership levels combined only
+            parts = [rows[(year, l)] for l in ("L1", "L2", "L3")]
+            if (sum(p["applications"] for p in parts), sum(p["funded"] for p in parts)) != (apps, funded):
+                sys.exit(f"{year} L1-L3 sum disagrees with NHMRC workbook")
+            for p in parts:
+                p["source"] += "; NHMRC Summary of results workbook (L1-L3 combined total only)"
+            continue
+        add(rows, year, code, apps, funded, "NHMRC Summary of results workbook")
+        if (year, code) in amounts and abs(amounts[(year, code)] - amt) > 1:
+            sys.exit(f"Funding for {(year, code)} disagrees: AAMRI {amounts[(year, code)]} vs workbook {amt}")
+        amounts[(year, code)] = amt
+    missing = [k for k in rows if k[0] != 2019 and k not in wb]
+    if missing:
+        sys.exit(f"Rounds/levels missing from NHMRC workbooks: {missing}")
 
     out.mkdir(parents=True, exist_ok=True)
     fields = ["round", "level", "career_stage", "applications", "funded",

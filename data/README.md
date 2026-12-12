@@ -2,7 +2,7 @@
 
 ## NHMRC Investigator Grant outcomes
 
-`nhmrc/investigator_outcomes.csv` has applications, funded counts, funded rate and (for 2023–24) funding awarded, by round and grant level. It covers every round from 2019 to 2025. `nhmrc/career_stage_summary.csv` compares each level with early-career researchers. Both files are generated from the AAMRI and NHMRC source documents by `nhmrc/build_investigator_outcomes.py`; see `nhmrc/README.md`. Percentages are percentage points (23.4 means 23.4%). Dollar amounts are nominal AUD.
+`nhmrc/investigator_outcomes.csv` has applications, funded counts, funded rate and funding awarded, by round and grant level, for every round from 2019 to 2025. Funding is per level everywhere except 2019 L1–L3, which NHMRC reported combined. `nhmrc/career_stage_summary.csv` compares each level with early-career researchers. `nhmrc/investigator_totals.csv` has scheme totals. `nhmrc/cia_average_age.csv` has the mean age of funded lead investigators by level (2019–2021 rounds). Every round is cross-checked across AAMRI reports, NHMRC PDFs and NHMRC's own "Summary of results" workbooks, which are committed in `nhmrc/raw/`; see `nhmrc/README.md`. Percentages are percentage points (23.4 means 23.4%). Dollar amounts are nominal AUD, totalled over the life of the grants.
 
 The 2025 round was transcribed from a chart and checked against the snapshot's printed totals. See `nhmrc/source-notes.md`.
 

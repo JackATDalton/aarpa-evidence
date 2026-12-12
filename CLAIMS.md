@@ -42,6 +42,11 @@ These are NHMRC Investigator Grant national outcomes for every round from 2019 t
 2. **"Roughly double" is accurate, and cautious.** From 2022 onwards the most senior level (L3) was funded at 1.8–2.2 times the early-career rate. In 2019–20 it was about 4 times, and pooled across all rounds it is 2.4 times.
 3. **"Senior" has to mean Leadership 3.** Mid-career Leadership 1 applicants have the *lowest* success rate of any level, below early-career applicants. Leadership 2 is only about 1.3 times the early-career rate. The pattern is a premium at the top level, not a steady rise with seniority.
 4. **This is descriptive only.** Levels have different eligibility rules, budgets and applicant pools, so the gap does not by itself show that reviewers are biased.
+5. **Money and age (supporting data, from NHMRC's own workbooks):**
+   - Leadership levels (L1–L3) received 67–74% of Investigator Grant funding in every round from 2019 to 2025.
+   - L3 alone received 24–34% of the money for 16–20% of grants (2020–2025).
+   - Funded L3 lead investigators averaged about 60 years old, against about 36–37 for EL1. This is from the 2019–2021 rounds, the only rounds with published age.
+   - See `data/nhmrc/investigator_totals.csv` and `data/nhmrc/cia_average_age.csv`.
 
 ### Suggested wording
 
