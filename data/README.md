@@ -2,9 +2,9 @@
 
 ## NHMRC Investigator Grant outcomes
 
-`nhmrc/investigator_outcomes.csv` is a normalized table of applications, awards, success rate, and amount by grant level and round/year, using the published NHMRC outcomes data and the AAMRI analysis as the supplied inputs. It is designed for direct plotting. `nhmrc/source-notes.md` records provenance and interpretation. Percentages are expressed as percentage points (e.g. 23.4 means 23.4%). Dollar amounts are nominal Australian dollars unless otherwise stated.
+`nhmrc/investigator_outcomes.csv` has applications, funded counts, funded rate and (for 2023–24) funding awarded, by round and grant level. It covers the 2019, 2020, 2021, 2023 and 2024 rounds. `nhmrc/career_stage_summary.csv` compares each level with early-career researchers. Both files are generated from the AAMRI source PDFs by `nhmrc/build_investigator_outcomes.py`; see `nhmrc/README.md`. Percentages are percentage points (23.4 means 23.4%). Dollar amounts are nominal AUD.
 
-The source research notes have uneven year coverage. A missing year or grant level means no verified observation is included; it is not zero. Do not describe it as a complete 2019–2026 panel without adding and documenting the missing source years.
+The 2022 and 2025 rounds are not yet included. A missing round means no verified observation, not zero. See `nhmrc/source-notes.md`.
 
 ## Australian Government R&D support
 

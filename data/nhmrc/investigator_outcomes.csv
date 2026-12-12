@@ -1,16 +1,26 @@
-year,level,applications,awards,success_rate_percent,amount_aud,source
-2024,L3,167,39,23.4,110200000,AAMRI 2024 NHMRC outcomes Tables 2-3
-2024,L2,,,,,AAMRI 2024 NHMRC outcomes Table 2
-2024,L1,309,32,10.4,,AAMRI 2024 NHMRC outcomes Table 2
-2024,EL2,,,,,AAMRI 2024 NHMRC outcomes Table 2
-2024,EL1,564,79,14.0,51500000,AAMRI 2024 NHMRC outcomes Tables 2-3
-2023,L3,,,26.2,,AAMRI 2024 NHMRC outcomes Table 2
-2023,L2,,,17.6,,AAMRI 2024 NHMRC outcomes Table 2
-2023,L1,,,10.5,,AAMRI 2024 NHMRC outcomes Table 2
-2023,EL2,,,9.8,,AAMRI 2024 NHMRC outcomes Table 2
-2023,EL1,,,14.9,,AAMRI 2024 NHMRC outcomes Table 2
-2021,L3,,,33.6,,AAMRI 2024 NHMRC outcomes Table 2
-2021,L2,,,12.4,,AAMRI 2024 NHMRC outcomes Table 2
-2021,L1,,,8.8,,AAMRI 2024 NHMRC outcomes Table 2
-2021,EL2,,,11.5,,AAMRI 2024 NHMRC outcomes Table 2
-2021,EL1,,,16.8,,AAMRI 2024 NHMRC outcomes Table 2
+round,level,career_stage,applications,funded,funded_rate_percent,funding_awarded_aud,source
+2019,EL1,early career,617,86,13.9,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2019,EL2,early career,475,43,9.1,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2019,L1,mid career,478,35,7.3,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2019,L2,senior,195,40,20.5,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2019,L3,most senior,92,42,45.7,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2020,EL1,early career,670,83,12.4,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2020,EL2,early career,391,39,10.0,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2020,L1,mid career,459,42,9.2,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2020,L2,senior,168,28,16.7,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2020,L3,most senior,92,45,48.9,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3"
+2021,EL1,early career,555,93,16.8,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2021,EL2,early career,459,53,11.5,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2021,L1,mid career,330,29,8.8,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2021,L2,senior,226,28,12.4,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2021,L3,most senior,152,51,33.6,,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2023,EL1,early career,529,79,14.9,49967233,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2023,EL2,early career,346,34,9.8,50146456,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2023,L1,mid career,277,29,10.5,74658450,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2023,L2,senior,227,40,17.6,113029425,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2023,L3,most senior,130,34,26.2,91446660,"AAMRI (2024), 2023 NHMRC grant outcomes, Tables 2-3; AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2024,EL1,early career,564,79,14.0,51462424,"AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2024,EL2,early career,386,45,11.7,68467590,"AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2024,L1,mid career,309,32,10.4,86403304,"AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2024,L2,senior,240,34,14.2,94647765,"AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"
+2024,L3,most senior,167,39,23.4,110227417,"AAMRI (2025), 2024 NHMRC grant outcomes, Tables 2-3"

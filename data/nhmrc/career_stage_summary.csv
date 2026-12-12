@@ -1,0 +1,25 @@
+period,group,applications,funded,funded_rate_percent,ratio_to_early_career
+2019,early_career_EL1_EL2,1092,129,11.8,1.0
+2019,mid_career_L1,478,35,7.3,0.62
+2019,senior_L2,195,40,20.5,1.74
+2019,most_senior_L3,92,42,45.7,3.86
+2020,early_career_EL1_EL2,1061,122,11.5,1.0
+2020,mid_career_L1,459,42,9.2,0.8
+2020,senior_L2,168,28,16.7,1.45
+2020,most_senior_L3,92,45,48.9,4.25
+2021,early_career_EL1_EL2,1014,146,14.4,1.0
+2021,mid_career_L1,330,29,8.8,0.61
+2021,senior_L2,226,28,12.4,0.86
+2021,most_senior_L3,152,51,33.6,2.33
+2023,early_career_EL1_EL2,875,113,12.9,1.0
+2023,mid_career_L1,277,29,10.5,0.81
+2023,senior_L2,227,40,17.6,1.36
+2023,most_senior_L3,130,34,26.2,2.03
+2024,early_career_EL1_EL2,950,124,13.1,1.0
+2024,mid_career_L1,309,32,10.4,0.79
+2024,senior_L2,240,34,14.2,1.09
+2024,most_senior_L3,167,39,23.4,1.79
+pooled 2019-2024 (5 rounds),early_career_EL1_EL2,4992,634,12.7,1.0
+pooled 2019-2024 (5 rounds),mid_career_L1,1853,167,9.0,0.71
+pooled 2019-2024 (5 rounds),senior_L2,1056,170,16.1,1.27
+pooled 2019-2024 (5 rounds),most_senior_L3,633,211,33.3,2.62

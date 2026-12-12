@@ -53,3 +53,7 @@ The Australian evidence is **moderate**. NHMRC's Investigator Grant data show se
 - **"The cause"** and **"consequences / brain drain"** sections: use the NHMRC L3 vs EL/L1 success rates and dollar shares, and the BC2 evaluation's ECR-decline finding (once verified).
 - Frame it as a **mid-career squeeze** plus concentration of funds in senior hands, rather than "peer review is biased against the young". The data support the former better.
 - The NIH figures give international context showing the pattern is not unique to Australia, which supports the argument that it is structural to committee-based, track-record-weighted funding.
+
+## Update (12 December 2026): full 2019–2024 panel
+
+National level-by-level outcomes are now available for the 2019, 2020, 2021, 2023 and 2024 rounds, in [`data/nhmrc/investigator_outcomes.csv`](../data/nhmrc/investigator_outcomes.csv), rebuilt from the AAMRI PDFs. Pooled, L3 was funded at 33.3% against 12.7% for EL1+EL2 (2.6×), with a range of 1.8–4.3× by year. L1 had the lowest rate (9.0%). The 2022 and 2025 rounds are still missing. See [`CLAIMS.md`](../CLAIMS.md) for suggested essay wording.
