@@ -23,27 +23,29 @@ All other figures in the essay cite published sources. They are not covered here
 
 ### What the data shows
 
-These are NHMRC Investigator Grant national outcomes for the 2019, 2020, 2021, 2023 and 2024 rounds. The figures are taken from NHMRC's tables as reproduced by AAMRI.
+These are NHMRC Investigator Grant national outcomes for every round from 2019 to 2025. The 2025 round funds grants starting in 2026.
 
 | Round | Early career (EL1+EL2) | Leadership 1 | Leadership 2 | Leadership 3 | L3 ÷ early career |
 |---|---|---|---|---|---|
 | 2019 | 11.8% | 7.3% | 20.5% | 45.7% | 3.9× |
 | 2020 | 11.5% | 9.2% | 16.7% | 48.9% | 4.3× |
 | 2021 | 14.4% | 8.8% | 12.4% | 33.6% | 2.3× |
+| 2022 | 15.1% | 10.2% | 17.8% | 27.3% | 1.8× |
 | 2023 | 12.9% | 10.5% | 17.6% | 26.2% | 2.0× |
 | 2024 | 13.1% | 10.4% | 14.2% | 23.4% | 1.8× |
-| **Pooled** | **12.7%** | **9.0%** | **16.1%** | **33.3%** | **2.6×** |
+| 2025 | 12.1% | 9.4% | 14.5% | 26.6% | 2.2× |
+| **Pooled** | **12.9%** | **9.2%** | **16.1%** | **31.2%** | **2.4×** |
 
-### Problems with the sentence as written
+### Notes on the sentence as written
 
-1. **The years don't match.** The data covers rounds 2019–2024, and 2022 is missing. The 2022 and 2025 round tables are only in NHMRC's own PDFs, which have not been added yet (see "Open items"). Until they are, "2019–2026" overstates the coverage.
-2. **"Roughly double" is the low end.** The most senior level (L3) was funded at 1.8–4.3 times the early-career rate, or 2.6 times pooled. The gap has narrowed from about 4× in 2019–20 to about 2× in 2023–24.
+1. **Years:** say "the 2019 to 2025 funding rounds". "2019–2026" is defensible only if it is explained that the 2025 round funds grants starting in 2026.
+2. **"Roughly double" is accurate, and cautious.** From 2022 onwards the most senior level (L3) was funded at 1.8–2.2 times the early-career rate. In 2019–20 it was about 4 times, and pooled across all rounds it is 2.4 times.
 3. **"Senior" has to mean Leadership 3.** Mid-career Leadership 1 applicants have the *lowest* success rate of any level, below early-career applicants. Leadership 2 is only about 1.3 times the early-career rate. The pattern is a premium at the top level, not a steady rise with seniority.
 4. **This is descriptive only.** Levels have different eligibility rules, budgets and applicant pools, so the gap does not by itself show that reviewers are biased.
 
 ### Suggested wording
 
-> My own analysis of NHMRC Investigator Grant outcomes from 2019 to 2024 found that the most senior researchers were funded at more than double the rate of early-career researchers: 33% against 13% of applications.
+> My own analysis of NHMRC Investigator Grant rounds from 2019 to 2025 found that the most senior researchers were funded at more than double the rate of early-career researchers: 31% against 13% of applications.
 
 ---
 
@@ -79,5 +81,4 @@ Caveat to keep in any figure note: "Australian-origin" is a proxy. It means an i
 
 ## Open items
 
-- **Add the 2022 and 2025 NHMRC rounds.** The level-by-level tables are in NHMRC's [2022 Investigator Grants outcomes factsheet](https://www.nhmrc.gov.au/sites/default/files/documents/attachments/Investigator_Grants_2022_Outcomes_Factsheet_updated%20(1)_0.pdf) and [2025 outcomes snapshot](https://www.nhmrc.gov.au/file/23228/download?token=yT1C7d_Q). These were not retrieved. Once they are added to `data/nhmrc/investigator_outcomes.csv`, rerun `figures/make_figures.py`. Note that the 2025 round funds grants starting in 2026, which may be what "2019–2026" was meant to cover.
 - **Chart placeholder in paragraph 27** (DARPA funding by performer type compared with Australian research funds) has no dataset in this repository yet.

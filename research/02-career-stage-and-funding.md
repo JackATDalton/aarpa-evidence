@@ -54,6 +54,6 @@ The Australian evidence is **moderate**. NHMRC's Investigator Grant data show se
 - Frame it as a **mid-career squeeze** plus concentration of funds in senior hands, rather than "peer review is biased against the young". The data support the former better.
 - The NIH figures give international context showing the pattern is not unique to Australia, which supports the argument that it is structural to committee-based, track-record-weighted funding.
 
-## Update (12 December 2026): full 2019–2024 panel
+## Update (12 December 2026): full 2019–2025 panel
 
-National level-by-level outcomes are now available for the 2019, 2020, 2021, 2023 and 2024 rounds, in [`data/nhmrc/investigator_outcomes.csv`](../data/nhmrc/investigator_outcomes.csv), rebuilt from the AAMRI PDFs. Pooled, L3 was funded at 33.3% against 12.7% for EL1+EL2 (2.6×), with a range of 1.8–4.3× by year. L1 had the lowest rate (9.0%). The 2022 and 2025 rounds are still missing. See [`CLAIMS.md`](../CLAIMS.md) for suggested essay wording.
+National level-by-level outcomes now cover every round from 2019 to 2025, in [`data/nhmrc/investigator_outcomes.csv`](../data/nhmrc/investigator_outcomes.csv). Pooled, L3 was funded at 31.2% against 12.9% for EL1+EL2 (2.4×). The ratio was about 4× in 2019–20 and 1.8–2.2× from 2022. L1 had the lowest rate of any level (9.2%). NHMRC's own 2022 factsheet matches AAMRI's figures exactly for 2019–2021. See [`CLAIMS.md`](../CLAIMS.md) for suggested essay wording.

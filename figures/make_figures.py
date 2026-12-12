@@ -71,16 +71,14 @@ def fig1():
         ys = [by.get(y, float("nan")) for y in xs]  # NaN breaks the line at missing rounds
         ax.plot(xs, ys, marker="o", lw=2.2 if lvl == "L3" else 1.4,
                 color=COL[lvl], label=LABEL[lvl])
-    ax.axvspan(2021.6, 2022.4, color="#eeeeee", zorder=0)
-    ax.text(2022, 2, "2022\nnot yet\nin dataset", ha="center", fontsize=8, color="#666666")
     ax.set_xticks(range(rounds[0], rounds[-1] + 1))
     ax.set_ylim(0, 55)
     ax.set_ylabel("Applications funded (%)")
     ax.set_title("NHMRC Investigator Grants: the most senior level is funded\n"
-                 "at about 2–4× the early-career rate", loc="left", fontsize=11)
+                 "at about twice the early-career rate (4× in 2019–20)", loc="left", fontsize=11)
     ax.legend(frameon=False, fontsize=8, loc="upper right")
-    fig.text(0, -0.04, "Source: NHMRC national outcomes as tabulated in AAMRI 2023 and 2024 "
-             "outcome analyses (Table 2). Analysis: J. Dalton.", fontsize=7, color="#555555")
+    fig.text(0, -0.08, "Source: NHMRC Investigator Grant outcomes, rounds 2019–2025 (NHMRC 2022 factsheet and "
+             "2025 snapshot;\nAAMRI 2023 and 2024 analyses). Analysis: J. Dalton.", fontsize=7, color="#555555")
     save(fig, "fig1_nhmrc_success_by_level")
 
 

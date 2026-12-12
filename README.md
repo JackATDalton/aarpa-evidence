@@ -6,7 +6,7 @@ The repository preserves exploratory and verification notes. Those notes are not
 
 ## Key findings represented in data
 
-- **NHMRC career stage:** in the 2019–2024 Investigator Grant rounds (2022 not yet included), the most senior level (L3) was funded at 33% of applications against 13% for early-career researchers (2.6×). The ratio ranged from 1.8× to 4.3× by year. Mid-career L1 applicants had the lowest rate of any level.
+- **NHMRC career stage:** across the 2019–2025 Investigator Grant rounds, the most senior level (L3) was funded at 31% of applications against 13% for early-career researchers (2.4×). The ratio was about 4× in 2019–20 and 1.8–2.2× from 2022. Mid-career L1 applicants had the lowest rate of any level.
 - **Inventor mobility:** the share of Australian-origin inventors patenting abroad doubled from 6.7% (1981–90) to 13.4% (2011–20), with about 60% of them in the US.
 - **Australian Government R&D support:** the SRI series distinguishes support for R&D from R&D performed by government organisations. These are different measures and must not be conflated.
 - **SERD submissions:** independent analysis of 392 published submissions found 23 that mention ARPA, DARPA, or ARIA by acronym. A separate broad qualitative screen identified 72 submissions with relevant high-risk or mission-oriented proposals. These are unweighted counts, not public opinion or endorsement rates.
@@ -34,7 +34,7 @@ See `data/README.md` for field definitions, units, source links, and cautions. R
 - `research/`: the AARPA essay research index and 26 topic notes, plus relevant analysis code and data documentation.
 - `CLAIMS.md`: the essay's own-analysis claims mapped to data and figures.
 - `figures/`: draft figures, chart-ready CSVs and the script that makes them.
-- `data/nhmrc/`: Investigator Grant outcomes by level for 2019–2024, rebuilt from the source PDFs by `build_investigator_outcomes.py`.
+- `data/nhmrc/`: Investigator Grant outcomes by level for 2019–2025, rebuilt from the source documents by `build_investigator_outcomes.py`.
 - `data/rd-spend/`: R&D support series and source files/links where available.
 - `data/inventor-mobility/`: machine-readable outputs and a reproducible pipeline for the WIPO and PatentsView inventor-mobility claims.
 - `rd-review/`: reproducible SERD published-submission analysis and public-safe data exports.

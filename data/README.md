@@ -2,9 +2,9 @@
 
 ## NHMRC Investigator Grant outcomes
 
-`nhmrc/investigator_outcomes.csv` has applications, funded counts, funded rate and (for 2023–24) funding awarded, by round and grant level. It covers the 2019, 2020, 2021, 2023 and 2024 rounds. `nhmrc/career_stage_summary.csv` compares each level with early-career researchers. Both files are generated from the AAMRI source PDFs by `nhmrc/build_investigator_outcomes.py`; see `nhmrc/README.md`. Percentages are percentage points (23.4 means 23.4%). Dollar amounts are nominal AUD.
+`nhmrc/investigator_outcomes.csv` has applications, funded counts, funded rate and (for 2023–24) funding awarded, by round and grant level. It covers every round from 2019 to 2025. `nhmrc/career_stage_summary.csv` compares each level with early-career researchers. Both files are generated from the AAMRI and NHMRC source documents by `nhmrc/build_investigator_outcomes.py`; see `nhmrc/README.md`. Percentages are percentage points (23.4 means 23.4%). Dollar amounts are nominal AUD.
 
-The 2022 and 2025 rounds are not yet included. A missing round means no verified observation, not zero. See `nhmrc/source-notes.md`.
+The 2025 round was transcribed from a chart and checked against the snapshot's printed totals. See `nhmrc/source-notes.md`.
 
 ## Australian Government R&D support
 

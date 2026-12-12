@@ -1,8 +1,15 @@
-"""Build the NHMRC Investigator Grant career-stage panel from the AAMRI reports.
+"""Build the NHMRC Investigator Grant career-stage panel, 2019-2025.
 
-Reads the national ("Total for Investigator Grant Scheme") columns of Table 2
-and the national funding column of Table 3 in each AAMRI report, cross-checks
-rounds that appear in both reports, and writes:
+Inputs (see fetch_sources.sh and source-notes.md):
+  - AAMRI 2023 and 2024 reports: national columns of Table 2 (2019-2021,
+    2023, 2024) and Table 3 (funding by level, 2023 and 2024).
+  - NHMRC 2022 Investigator Grants outcomes factsheet, Table 2 (2019-2022).
+    Supplies the 2022 round and independently re-checks 2019-2021.
+  - nhmrc_2025_snapshot_transcribed.csv: the 2025 round, transcribed from the
+    bar chart in NHMRC's 2025 outcomes snapshot (no table is published).
+    Checked against the snapshot's printed totals and per-level shares.
+
+Every overlapping round must agree across sources or the script stops. Writes:
 
   investigator_outcomes.csv   one row per round x level (applications, funded,
                               funded rate, funding awarded where published)
@@ -38,6 +45,11 @@ FUNDING_LABELS = {
     "Emerging Leadership 2": "EL2",
     "Emerging Leadership 1": "EL1",
 }
+FACTSHEET_2022 = "NHMRC-2022-Investigator-Grants-factsheet.pdf"
+SNAPSHOT_2025 = Path(__file__).resolve().parent / "nhmrc_2025_snapshot_transcribed.csv"
+# Printed on the 2025 snapshot: totals, and share of grants awarded by level.
+SNAPSHOT_2025_TOTALS = (1715, 229)
+SNAPSHOT_2025_SHARES = {"EL1": 33.2, "EL2": 19.2, "L1": 13.5, "L2": 14.0, "L3": 20.1}
 ORDER = ["EL1", "EL2", "L1", "L2", "L3"]
 STAGE = {"EL1": "early career", "EL2": "early career", "L1": "mid career",
          "L2": "senior", "L3": "most senior"}
@@ -82,26 +94,72 @@ def parse_table3(lines):
                 yield year, code, int(amt.group(1).replace(",", ""))
 
 
+def parse_factsheet_2022(lines):
+    """Yield (round, level, apps, funded, rate) from Table 2 of the 2022 factsheet.
+
+    Rows are printed level by level (L3, L2, L1, EL2, EL1), four rounds each,
+    with the level label on a separate line, so rows are assigned by order.
+    """
+    start = next(i for i, l in enumerate(lines) if "Statistics by leadership level" in l)
+    pat = re.compile(r"^\s*(?:[A-Za-z ()0-9]*?\s)?(20(?:19|20|21|22))\s+(\d+)\s+(\d+)\s+([\d.]+)%")
+    found = []
+    for line in lines[start + 1:]:
+        if line.startswith("Page "):
+            break
+        m = pat.match(line)
+        if m:
+            found.append(tuple(m.groups()))
+    levels = ["L3", "L2", "L1", "EL2", "EL1"]
+    if len(found) != 20:
+        sys.exit(f"Expected 20 rows in 2022 factsheet Table 2, found {len(found)}")
+    for i, (yr, apps, funded, rate) in enumerate(found):
+        yield int(yr), levels[i // 4], int(apps), int(funded), float(rate)
+
+
+def snapshot_2025():
+    """Aggregate the transcribed 2025 chart by level and check it against printed figures."""
+    agg = {}
+    for r in csv.DictReader(open(SNAPSHOT_2025)):
+        a, f = agg.get(r["level"], (0, 0))
+        agg[r["level"]] = (a + int(r["applications"]), f + int(r["funded"]))
+    tot = tuple(sum(v[i] for v in agg.values()) for i in (0, 1))
+    if tot != SNAPSHOT_2025_TOTALS:
+        sys.exit(f"2025 transcription totals {tot} != printed {SNAPSHOT_2025_TOTALS}")
+    for lvl, share in SNAPSHOT_2025_SHARES.items():
+        if abs(agg[lvl][1] / tot[1] * 100 - share) > 0.06:
+            sys.exit(f"2025 {lvl} share of grants does not match printed {share}%")
+    for lvl, (a, f) in agg.items():
+        yield 2025, lvl, a, f
+
+
+def add(rows, year, code, apps, funded, source, rate=None):
+    key = (year, code)
+    if rate is not None and abs(funded / apps * 100 - rate) > 0.06:
+        sys.exit(f"Printed rate {rate} != {funded}/{apps} for {key}")
+    if key in rows:
+        prev = rows[key]
+        if (prev["applications"], prev["funded"]) != (apps, funded):
+            sys.exit(f"Sources disagree for {key}: {prev} vs {(apps, funded)}")
+        prev["source"] += "; " + source
+        return
+    rows[key] = dict(round=year, level=code, career_stage=STAGE[code],
+                     applications=apps, funded=funded,
+                     funded_rate_percent=round(funded / apps * 100, 1), source=source)
+
+
 def main(src: Path, out: Path):
     rows, amounts = {}, {}
     for fname, source in REPORTS.items():
         lines = text_of(src / fname)
         for year, code, apps, funded, rate in parse_table2(lines):
-            key = (year, code)
-            if key in rows:
-                prev = rows[key]
-                if (prev["applications"], prev["funded"]) != (apps, funded):
-                    sys.exit(f"Reports disagree for {key}: {prev} vs {(apps, funded)}")
-                prev["source"] += "; " + source
-                continue
-            if abs(funded / apps * 100 - rate) > 0.06:
-                sys.exit(f"Printed rate {rate} != {funded}/{apps} for {key}")
-            rows[key] = dict(round=year, level=code, career_stage=STAGE[code],
-                             applications=apps, funded=funded,
-                             funded_rate_percent=round(funded / apps * 100, 1),
-                             source=source)
+            add(rows, year, code, apps, funded, source, rate)
         for year, code, amt in parse_table3(lines):
             amounts[(year, code)] = amt
+    for year, code, apps, funded, rate in parse_factsheet_2022(text_of(src / FACTSHEET_2022)):
+        add(rows, year, code, apps, funded, "NHMRC (2022), Investigator Grants 2022 Outcomes Factsheet, Table 2", rate)
+    for year, code, apps, funded in snapshot_2025():
+        add(rows, year, code, apps, funded,
+            "NHMRC (2025), 2025 Investigator Grants Outcomes snapshot (chart, transcribed)")
 
     out.mkdir(parents=True, exist_ok=True)
     fields = ["round", "level", "career_stage", "applications", "funded",

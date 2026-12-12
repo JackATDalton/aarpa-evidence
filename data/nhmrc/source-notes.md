@@ -4,23 +4,28 @@ Research note: [`research/02-career-stage-and-funding.md`](../../research/02-car
 
 ## Sources
 
-The national ("Total for Investigator Grant Scheme") columns are taken from NHMRC's figures as tabulated by the Association of Australian Medical Research Institutes (AAMRI):
-
-| Report | Rounds used | Tables |
+| Source | Rounds used | What |
 |---|---|---|
-| AAMRI (2024), [*2023 NHMRC grant outcomes for the medical research sector*](https://aamri.org.au/wp-content/uploads/2024/07/AAMRI-Analysis-2023-NHMRC-outcomes-for-MRI-sector.pdf) | 2019, 2020, 2021, 2023 | Table 2 (applications and funded by level), Table 3 (2023 funding by level) |
-| AAMRI (2025), [*2024 NHMRC grant outcomes for the medical research sector*](https://aamri.org.au/wp-content/uploads/2025/12/AAMRI-Analysis-2024-NHMRC-outcomes-FINAL.pdf) | 2021, 2023, 2024 | Table 2, Table 3 (2024 funding by level) |
+| AAMRI (2024), [*2023 NHMRC grant outcomes for the medical research sector*](https://aamri.org.au/wp-content/uploads/2024/07/AAMRI-Analysis-2023-NHMRC-outcomes-for-MRI-sector.pdf) | 2019, 2020, 2021, 2023 | Table 2 national columns; Table 3 (2023 funding by level) |
+| AAMRI (2025), [*2024 NHMRC grant outcomes for the medical research sector*](https://aamri.org.au/wp-content/uploads/2025/12/AAMRI-Analysis-2024-NHMRC-outcomes-FINAL.pdf) | 2021, 2023, 2024 | Table 2 national columns; Table 3 (2024 funding by level) |
+| NHMRC (2022), [*Investigator Grants 2022 Outcomes Factsheet*](https://www.nhmrc.gov.au/sites/default/files/documents/attachments/Investigator_Grants_2022_Outcomes_Factsheet_updated%20(1)_0.pdf) | 2019–2022 | Table 2, statistics by leadership level |
+| NHMRC (2025), [*2025 Investigator Grants Outcomes snapshot*](https://www.nhmrc.gov.au/file/23228/download?token=yT1C7d_Q) | 2025 | Bar chart "Applications submitted and grants awarded by gender" |
 
-The 2021 and 2023 rounds appear in both reports. The build script checks that they match, which they do. It also checks every printed funded rate against funded ÷ applications. Level totals match the scheme totals, for example 229 grants in 2024.
+## Checks
 
-AAMRI is a sector peak body, not the primary source. NHMRC's own outcome files are at <https://www.nhmrc.gov.au/funding/data-research/outcomes>.
+The 2019, 2020, 2021 and 2023 rounds each appear in two independent tables (2019–2021 in both an AAMRI report and the NHMRC factsheet). The build script stops if any two disagree; none do. The 2022 and 2024 rounds come from one source each. It also checks every printed funded rate against funded ÷ applications. Level totals match the scheme totals: 1,416 applications and 225 grants in 2022, and 229 grants in 2024.
 
-## Coverage gaps
+## The 2025 round
 
-- **2022 round:** not in either AAMRI report. Source: NHMRC, [Investigator Grants 2022 Outcomes Factsheet](https://www.nhmrc.gov.au/sites/default/files/documents/attachments/Investigator_Grants_2022_Outcomes_Factsheet_updated%20(1)_0.pdf). The scheme-wide funded rate was 15.9% across 225 grants.
-- **2025 round** (funding starts 2026): Source: NHMRC, [2025 Investigator Grants Outcomes snapshot](https://www.nhmrc.gov.au/file/23228/download?token=yT1C7d_Q). The scheme-wide funded rate was 13.4% across 1,715 applications. Be careful: the per-level percentages in NHMRC snapshots can be *shares of grants awarded*, not success rates. For example, in 2024, 79 of 230 grants (34.3%) went to EL1.
+NHMRC published the 2025 level breakdown only as a bar chart, labelled with counts by gender. `nhmrc_2025_snapshot_transcribed.csv` copies those labels. The labels are also in the PDF's text layer. The build checks the transcription against the snapshot's printed figures:
+- total applications (1,715) and grants (229);
+- each level's printed share of grants awarded (EL1 33.2%, EL2 19.2%, L1 13.5%, L2 14.0%, L3 20.1%).
 
-A missing round is not zero. Add rows to `investigator_outcomes.csv` only from a level-by-level table of applications and funded counts.
+Those printed percentages are **shares of grants**, not success rates. Don't plot them as success rates.
+
+## Retrieval
+
+AAMRI's PDFs download with `fetch_sources.sh`. NHMRC's site refuses automated downloads, so the two NHMRC PDFs have to be saved by hand from a browser. The script then checks them against pinned checksums. None of the source PDFs are redistributed here.
 
 ## Interpretation
 
