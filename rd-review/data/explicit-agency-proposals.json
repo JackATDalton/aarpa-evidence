@@ -1,0 +1,32 @@
+{
+  "definition": "Explicit proposal for a new Australian ARPA/ARIA-like agency or body, rather than a program/fund, coordinating agency, existing-agency reform, or research centre.",
+  "count": 3,
+  "denominator": 392,
+  "percentage": 0.7653061224489796,
+  "included": [
+    {
+      "number": 101,
+      "respondent": "Firefly information Services",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/101"
+    },
+    {
+      "number": 184,
+      "respondent": "Astralis",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/184"
+    },
+    {
+      "number": 201,
+      "respondent": "Nucleate Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/201"
+    }
+  ],
+  "borderline_excluded": {
+    "55": "ARIA-inspired division within CSIRO; not a separate new agency.",
+    "211": "Endorses the ARPA model, without explicitly proposing a new agency.",
+    "350": "Proposes a UARC-style organisation for complex high-risk defence research; a research-centre model rather than an ARPA funding agency.",
+    "94": "National Innovation Agency primarily coordinating cross-government investment; insufficiently specific to a dedicated high-risk/ARPA agency.",
+    "437": "Reconsider existing PFRAs using DARPA-inspired leadership and coordination, not an explicit new agency.",
+    "460": "New moonshot program, not a dedicated agency.",
+    "256": "Coordinating agency and high-risk funding proposals, not an explicit new dedicated ARPA-like agency."
+  }
+}

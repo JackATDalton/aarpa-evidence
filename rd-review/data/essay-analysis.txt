@@ -1,0 +1,62 @@
+AARPA essay evidence review — 12 November 2026
+
+Assessment
+
+The submissions support an argument about constituency-aligned advocacy and protection of existing research capacity. They do not establish that incumbents opposed AARPA, that they generally reject new agencies, or that incumbent lobbying caused AARPA not to be created. A stronger formulation is that reform proposals are frequently combined with demands to preserve or expand existing funding channels. Genuine concern about complementarity between basic and applied research is an alternative explanation to budget self-interest.
+
+Method
+
+Screened the extracted text of all 392 published responses and their 328 downloaded attachments with reproducible thematic searches, then reviewed relevant recommendation sections and contextual passages, including major institutional submissions. This is a qualitative, targeted documentary review, not a representative opinion survey or a manually coded census of recommendations. Searches are in thematic_scan.py and their results in thematic-index.json. Verified evidence for 13 selected submissions is in essay-evidence.json. Source URLs and downloaded text are included there. Broad keyword matches must not be reported as the proportion advocating a policy. The consultation questions themselves invite discussion of funding, basic research, and institutions, which influences thematic frequency.
+
+General position
+
+Recurring themes include inadequate or unstable funding; the burden and fragmentation of grants; weak links between discovery, translation and industry; a need for longer horizons, coordination, and mission-oriented work; and protection of discovery research, workforce and infrastructure. The institutional responses reviewed are often dissatisfied with the current system and propose reforms. Their preferred reforms commonly preserve an important role for their existing institutions or member organisations. There are substantial differences between constituencies: regional universities seek a broader geographical distribution, whereas research-intensive universities emphasise scale, concentration and full research costs. Industry-facing responses can defend tax incentives against competing calls for direct grants.
+
+Evidence supporting a narrower incentive argument
+
+Science & Technology Australia (#460), recommendation 5, seeks block-grant increases proportional to additional schemes. This is especially useful evidence of an explicit request to protect established research funding when adding new instruments. However, its recommendation 4 also proposes a $2.5 billion Sovereign Capability Moonshot Program. Its submission is both reformist and protective.
+
+The University of Sydney (#464) welcomes stronger research-industry links but warns against financing these at the expense of the ecosystem generating basic research. NSW Smart Sensing Network (#217) similarly cautions against reallocations that damage valued programs. These establish concern about displacement, not hostility to an ARPA in particular.
+
+CSIRO (#423), executive summary, argues for sustained real funding for publicly funded research agencies and stresses existing capabilities. It simultaneously endorses applied, goal-oriented research and systemic reform.
+
+Swanson Reed (#96) explicitly opposes shifting support from the R&D Tax Incentive to grant-based priority funding. This is a clear example of distributional competition beyond the university sector; it is not specific evidence about AARPA.
+
+RUN (#157) seeks a stronger and more diversified base of capabilities focused on regional and smaller universities. Its constituency priorities differ visibly from Go8's concentration argument, without proving that either group's preferred allocation is socially inefficient.
+
+Counterevidence that the essay should acknowledge
+
+Go8 (#428), recommendation 2, advocates a single National Agency for Research & Innovation. ATSE (#256), recommendation 1, calls for a coordinating government agency. IRU (#412) also proposes a national coordinating agency. AAMRI (#255) considers a single granting agency and advocates a high-risk, high-gain funding stream for early inventions. The Academy of Science (#436) calls for substantial systemic redesign and learning from DARPA/SBIR. The University of Melbourne (#363) favourably cites ARIA and proposes new institutions and high-risk translation support. The University of Newcastle (#437) recommends exploring DARPA-inspired models for public research agencies.
+
+A coordinating agency is different from an independent ARPA whose program managers can select, manage and terminate a portfolio of high-risk projects. Nonetheless, these proposals contradict a blanket claim that incumbents do not lobby for new bodies or only preserve the status quo. The evidence is consistent with support for institutional reform when existing capabilities and funding are preserved or enhanced.
+
+Nucleate Australia (#201) explicitly advocates an independent, high-agility Australian Advanced Research Projects Agency, including term-limited expert program managers. That is much stronger evidence of support for AARPA than a passing reference to DARPA, a quantum-computing award, or an attached investor spreadsheet.
+
+Acronym count audit
+
+The previous count remains correct as a literal acronym search: 23/392 (5.9%) mention ARPA, DARPA or ARIA; 22 mention ARPA/DARPA; 4 mention ARIA. Including full agency names, AARPA and IARPA finds 25/392 (6.4%). The additional responses are #55 (Anonymous), which proposes an ARIA-inspired secure CSIRO division, and #211 (Anonymous), which endorses the American Advanced Research Projects Agency model without writing the acronym.
+
+Do not describe either 23 or 25 as the number supporting an independent Australian ARPA. Some mentions are incidental, such as UNSW and NSW discussion of DARPA quantum benchmarking or Charlie Nave's supporting spreadsheet. Conversely, STA proposes substantial mission funding without those acronyms. Non-mention cannot be coded as opposition or absence of related ideas. These are self-selected published submissions, not weighted organisations, funding shares or a representative national sample. The other 79 submissions are unavailable.
+
+Quote verification: Go8 Accord 2023
+
+The quoted wording about research investment being stretched too thinly is present on printed page 36 of the Go8 Accord submission. Printed page 35 proposes a small number of federal research-intensive universities. Context matters: page 36 also envisages other universities retaining access to competitive project funding. Printed page 38 recognises that full-cost funding within a fixed envelope means fewer awards. This is evidence of an allocation preference, not of opposing all new bodies.
+
+Primary source: https://www.education.gov.au/system/files/documents/submission-file/2023-04/AUA_tranche1_The%20Group%20of%20Eight.pdf
+
+Funding fact-check
+
+The 2025–26 official SRI release estimates $15.14bn and 0.53% of GDP, not 0.49%. It gives $12.46bn/0.54% in 2021–22, $13.17bn/0.51% in 2022–23, $13.86bn/0.52% in 2023–24, and $14.92bn/0.54% in 2024–25. Nominal funding has therefore not been flat since 2021. The department describes real spending and the GDP share as relatively consistent over the last decade. Claims of a continuous real decline need a specified deflator, series and comparison period. This measure includes the R&D Tax Incentive and must be called Australian Government support/investment in R&D, not simply agency budgets.
+
+The 0.67% historical peak is dated 2011–12 in John Howard's 2024 UTS analysis, not 2012–13. Historical SRI estimates are revised: do not splice older vintages into a new series without checking consistency. A defensible alternative is to use the official 2025–26 comparison: 0.53% of GDP versus the latest comparator of 0.73% OECD average (2022).
+
+Primary source: https://www.industry.gov.au/news/what-can-2025-26-sri-budget-tables-tell-us-about-australian-government-investments-science-research-and-innovation
+Historical analysis: https://www.uts.edu.au/globalassets/sites/default/files/2024-04/Science_Research_and_Innovation_What_the_Data_Tells_Us_0.pdf
+
+Suggested passage
+
+Established organisations have strong incentives to secure the funding channels on which their members depend. The R&D review submissions show this alongside substantial demands for reform. CSIRO argued for sustained real funding for public research agencies; the Group of Eight sought full-cost research funding; and Science & Technology Australia sought university block-grant increases alongside new schemes. These positions can reflect genuine needs, but they also illustrate the political difficulty of financing a new instrument from an existing budget. Several incumbents proposed new coordinating bodies or mission programs. The obstacle is therefore not a universal refusal of reform, but building a coalition for an independent agency with its own mandate, discretion and budget. Only 23 of the 392 published submissions mentioned ARPA, DARPA or ARIA by acronym—a measure of their visibility in the consultation, not a vote on AARPA.
+
+Interpretive limit
+
+This material cannot verify private Canberra conversations or demonstrate why a government chose not to establish AARPA. Describe those conversations as personal observations. Establishing that AARPA is the most impactful marginal use of funding requires a separate comparative case about capabilities, implementation, additionality and opportunity cost.

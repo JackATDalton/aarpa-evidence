@@ -1,0 +1,4292 @@
+{
+  "snapshot_download_date": "2026-11-11",
+  "analysis_dates": [
+    "2026-11-11",
+    "2026-11-12"
+  ],
+  "submissions": [
+    {
+      "number": 1,
+      "respondent": "Haydn Lynch",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/1",
+      "attachments": []
+    },
+    {
+      "number": 2,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/2",
+      "attachments": []
+    },
+    {
+      "number": 5,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/5",
+      "attachments": []
+    },
+    {
+      "number": 6,
+      "respondent": "Jalal Y. A. Khawaldeh",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/6",
+      "attachments": [
+        {
+          "filename": "Submission to the Strategic Examination of Australia's R&D System.pdf",
+          "size_bytes": 4181960,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3393eafdf78b5524a8d9f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/7",
+      "attachments": []
+    },
+    {
+      "number": 8,
+      "respondent": "James Kruger",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/8",
+      "attachments": []
+    },
+    {
+      "number": 9,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/9",
+      "attachments": []
+    },
+    {
+      "number": 10,
+      "respondent": "Associate Professor Joy Wolfram",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/10",
+      "attachments": [
+        {
+          "filename": "How university research prevents millions of cancer deaths.docx",
+          "size_bytes": 16702,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3398a46cdfa528473dbb2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "respondent": "Carlos Mugruza-Vassallo",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/11",
+      "attachments": [
+        {
+          "filename": "2016-ICTcti.pdf",
+          "size_bytes": 608577,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil339cba73477b5258967e3?json=true"
+        },
+        {
+          "filename": "2024-eCommerce.pdf",
+          "size_bytes": 1098742,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil339cbb1cb2dc03e7625ae?json=true"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/13",
+      "attachments": []
+    },
+    {
+      "number": 14,
+      "respondent": "Danny Samson",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/14",
+      "attachments": [
+        {
+          "filename": "dsamson submission.pdf",
+          "size_bytes": 82009,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil33a821fc27288cc24bff7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "respondent": "Cuma Yaşarer",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/15",
+      "attachments": []
+    },
+    {
+      "number": 17,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/17",
+      "attachments": []
+    },
+    {
+      "number": 18,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/18",
+      "attachments": []
+    },
+    {
+      "number": 19,
+      "respondent": "Eric Ranson",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/19",
+      "attachments": []
+    },
+    {
+      "number": 20,
+      "respondent": "Angela Shi",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/20",
+      "attachments": []
+    },
+    {
+      "number": 21,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/21",
+      "attachments": []
+    },
+    {
+      "number": 22,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/22",
+      "attachments": []
+    },
+    {
+      "number": 23,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/23",
+      "attachments": []
+    },
+    {
+      "number": 25,
+      "respondent": "Peter Wooldridge FIEAust",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/25",
+      "attachments": []
+    },
+    {
+      "number": 26,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/26",
+      "attachments": []
+    },
+    {
+      "number": 27,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/27",
+      "attachments": []
+    },
+    {
+      "number": 29,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/29",
+      "attachments": []
+    },
+    {
+      "number": 30,
+      "respondent": "Daniel Getts",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/30",
+      "attachments": []
+    },
+    {
+      "number": 31,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/31",
+      "attachments": []
+    },
+    {
+      "number": 32,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/32",
+      "attachments": []
+    },
+    {
+      "number": 33,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/33",
+      "attachments": []
+    },
+    {
+      "number": 35,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/35",
+      "attachments": []
+    },
+    {
+      "number": 36,
+      "respondent": "Professor Jenny Stewart",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/36",
+      "attachments": []
+    },
+    {
+      "number": 37,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/37",
+      "attachments": [
+        {
+          "filename": "Enhancing Australia’s R&D Ecosystem.docx",
+          "size_bytes": 26982,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil33f9f1e3f1801a7abfcc1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/38",
+      "attachments": []
+    },
+    {
+      "number": 39,
+      "respondent": "Don Scott-Kemmis",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/39",
+      "attachments": [
+        {
+          "filename": "Submission- Strategic R&D Review 2025.docx",
+          "size_bytes": 25945,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil33fefff7caa7223275608?json=true"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "respondent": "Brad Parsons (Rely Ability)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/42",
+      "attachments": [
+        {
+          "filename": "Submission from Rely Ability.pdf",
+          "size_bytes": 84827,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3403fc0aaae84f45a9a25?json=true"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/43",
+      "attachments": []
+    },
+    {
+      "number": 45,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/45",
+      "attachments": []
+    },
+    {
+      "number": 46,
+      "respondent": "Dr Brendan Walker-Munro",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/46",
+      "attachments": [
+        {
+          "filename": "Submission on the Strategic Examination of Research and Development Discussion Paper.pdf",
+          "size_bytes": 401357,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3414a4d5f22ef257a7515?json=true"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "respondent": "Vanessa Lui",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/47",
+      "attachments": []
+    },
+    {
+      "number": 48,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/48",
+      "attachments": []
+    },
+    {
+      "number": 49,
+      "respondent": "Dr. Elliot Duff",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/49",
+      "attachments": [
+        {
+          "filename": "SERD Submission - Elliot Duff - Repairing the Australian Innovation Ecosystem.pdf",
+          "size_bytes": 247529,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil341a2ce250d9103eef566?json=true"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "respondent": "Prof Martie-Louise Verreynne and Prof Rui Torres de Oliveira",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/50",
+      "attachments": [
+        {
+          "filename": "Verreynne_TorresdeOliveira_response to SERD.pdf",
+          "size_bytes": 412413,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil341d769128f7f76a82215?json=true"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "respondent": "Dr Goslik Schepers",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/51",
+      "attachments": []
+    },
+    {
+      "number": 53,
+      "respondent": "Stuart Snell for the UNSW SMaRT Centre",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/53",
+      "attachments": [
+        {
+          "filename": "UNSW SMaRT Centre Submission-DISR Strategic Examination of RD-FINAL.pdf",
+          "size_bytes": 222965,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3423934a3c03d92c58c40?json=true"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/55",
+      "attachments": []
+    },
+    {
+      "number": 56,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/56",
+      "attachments": []
+    },
+    {
+      "number": 57,
+      "respondent": "ADKL Labs",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/57",
+      "attachments": [
+        {
+          "filename": "Submission to the Strategic Examination of R&D Discussion Paper.pdf",
+          "size_bytes": 87823,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil342ec1db1d3dd8c32059d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/59",
+      "attachments": [
+        {
+          "filename": "Elevating First Nations knowledge and leadership within Australia.docx",
+          "size_bytes": 41999,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3437f2c0e3f8c64bc1275?json=true"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/60",
+      "attachments": []
+    },
+    {
+      "number": 61,
+      "respondent": "ZIGER ENERGY SYSTEMS",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/61",
+      "attachments": [
+        {
+          "filename": "ZIGER ENERGY SYSTEMS - ANSWERS FOR QUESTIONS ON STRATEGIC R&D EXAMINAITON.pdf",
+          "size_bytes": 206553,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil343ca103728d9a07e660c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/63",
+      "attachments": []
+    },
+    {
+      "number": 64,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/64",
+      "attachments": []
+    },
+    {
+      "number": 65,
+      "respondent": "Mark Westoby",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/65",
+      "attachments": []
+    },
+    {
+      "number": 66,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/66",
+      "attachments": []
+    },
+    {
+      "number": 67,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/67",
+      "attachments": []
+    },
+    {
+      "number": 68,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/68",
+      "attachments": [
+        {
+          "filename": "Proposals.docx",
+          "size_bytes": 16769,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil344ce3d5f290b9b824974?json=true"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "respondent": "MOHAMED SURAJ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/69",
+      "attachments": []
+    },
+    {
+      "number": 70,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/70",
+      "attachments": []
+    },
+    {
+      "number": 71,
+      "respondent": "steven prawer",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/71",
+      "attachments": []
+    },
+    {
+      "number": 72,
+      "respondent": "Professor Michael Cardew-Hall",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/72",
+      "attachments": []
+    },
+    {
+      "number": 73,
+      "respondent": "Peter Cebon, University of Melbourne",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/73",
+      "attachments": [
+        {
+          "filename": "250321 Peter Cebon SERD submission.pdf",
+          "size_bytes": 256799,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3462058218bda1d81fd4d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "respondent": "nick hazell",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/74",
+      "attachments": [
+        {
+          "filename": "Changes to the R+D incentive  in Australia-1.docx",
+          "size_bytes": 1144571,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34621762e5522d72de5c9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "respondent": "School of Nursing and Midwifery, Edith Cowan University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/75",
+      "attachments": [
+        {
+          "filename": "Response to the R&D discussion paper.docx",
+          "size_bytes": 15460,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3466835d63610eaac3bb5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/76",
+      "attachments": []
+    },
+    {
+      "number": 78,
+      "respondent": "Dr Phil Dooley | ASC President",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/78",
+      "attachments": [
+        {
+          "filename": "ASC submission 2603-PD.docx",
+          "size_bytes": 328046,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34706bc573e7fcf47893f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "respondent": "Dr Alfredo Martinez-Coll",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/79",
+      "attachments": [
+        {
+          "filename": "R&D submission_29_03_25.docx",
+          "size_bytes": 24060,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34756be0cf5a0a41c1f97?json=true"
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/80",
+      "attachments": []
+    },
+    {
+      "number": 81,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/81",
+      "attachments": []
+    },
+    {
+      "number": 82,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/82",
+      "attachments": []
+    },
+    {
+      "number": 83,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/83",
+      "attachments": []
+    },
+    {
+      "number": 85,
+      "respondent": "Igor Gonda",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/85",
+      "attachments": []
+    },
+    {
+      "number": 86,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/86",
+      "attachments": []
+    },
+    {
+      "number": 87,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/87",
+      "attachments": []
+    },
+    {
+      "number": 88,
+      "respondent": "Connect Macquarie Park Innovation District",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/88",
+      "attachments": [
+        {
+          "filename": "CMPID R&D Review submission - final.pdf",
+          "size_bytes": 970394,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34847d7eed60320123a1f?json=true"
+        },
+        {
+          "filename": "MPIDEconomicImportanceReport-Updated (1).pdf",
+          "size_bytes": 2929188,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34847df441603df3b7dd1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "respondent": "Nova Terra",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/89",
+      "attachments": [
+        {
+          "filename": "NTI SERD Attachment.docx",
+          "size_bytes": 17963,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3484d6480c5a2ff4dcd7b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "respondent": "Thomas Stace",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/91",
+      "attachments": [
+        {
+          "filename": "Stace SERD submission 2025.pdf",
+          "size_bytes": 502746,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34872fa0e560f3bd7ea3a?json=true"
+        },
+        {
+          "filename": "SERD attachment.pdf",
+          "size_bytes": 3715481,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34873106cde78782bd9d8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/92",
+      "attachments": []
+    },
+    {
+      "number": 93,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/93",
+      "attachments": []
+    },
+    {
+      "number": 94,
+      "respondent": "Douglas Robertson",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/94",
+      "attachments": [
+        {
+          "filename": "R&D Submission.docx",
+          "size_bytes": 555432,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil348af2e12c5a6fe959bd4?json=true"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/95",
+      "attachments": []
+    },
+    {
+      "number": 96,
+      "respondent": "Swanson Reed",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/96",
+      "attachments": [
+        {
+          "filename": "R&D Review - Swanson Reed Submission.pdf",
+          "size_bytes": 395160,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil348c8b7c015ab92e31bd1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/98",
+      "attachments": []
+    },
+    {
+      "number": 99,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/99",
+      "attachments": []
+    },
+    {
+      "number": 100,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/100",
+      "attachments": []
+    },
+    {
+      "number": 101,
+      "respondent": "Firefly information Services",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/101",
+      "attachments": [
+        {
+          "filename": "Australia’s Future 7.docx",
+          "size_bytes": 30366,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil348fff886de74e83baa15?json=true"
+        }
+      ]
+    },
+    {
+      "number": 103,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/103",
+      "attachments": []
+    },
+    {
+      "number": 104,
+      "respondent": "The Australian Society for Medical Research",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/104",
+      "attachments": [
+        {
+          "filename": "ASMR_2025 Submissions re SERD.pdf",
+          "size_bytes": 566181,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3494d94e8a5ace6418cf4?json=true"
+        }
+      ]
+    },
+    {
+      "number": 105,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/105",
+      "attachments": []
+    },
+    {
+      "number": 106,
+      "respondent": "Bond University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/106",
+      "attachments": [
+        {
+          "filename": "Response to the Strat RD Bond University.pdf",
+          "size_bytes": 315241,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3494fada4a606742796c8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "respondent": "iPUT Technologies",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/109",
+      "attachments": [
+        {
+          "filename": "iPUT Technologies - R&DTI Overview - Feb 2023.docx",
+          "size_bytes": 18545,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil349588fbd1609cc34aec3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "respondent": "Australian Science Communicators",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/110",
+      "attachments": [
+        {
+          "filename": "Submission ASC 03:04.docx",
+          "size_bytes": 321216,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3495950511e717cf0f33c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 113,
+      "respondent": "Dr Adam Chrimes",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/113",
+      "attachments": []
+    },
+    {
+      "number": 114,
+      "respondent": "Defence Trailblazer",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/114",
+      "attachments": [
+        {
+          "filename": "DTB submission to SERD 2025.pdf",
+          "size_bytes": 380540,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a469e5ece7c1ef4a325?json=true"
+        }
+      ]
+    },
+    {
+      "number": 115,
+      "respondent": "Lee Walsh",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/115",
+      "attachments": []
+    },
+    {
+      "number": 117,
+      "respondent": "Francesca Beddie",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/117",
+      "attachments": []
+    },
+    {
+      "number": 118,
+      "respondent": "TAFE Directors Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/118",
+      "attachments": [
+        {
+          "filename": "TDA_Strategic Examination of R&D_Submission.pdf",
+          "size_bytes": 517317,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a4d3057ae77319ed91a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "respondent": "Cerebral Palsy Alliance/Remarkable",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/119",
+      "attachments": [
+        {
+          "filename": "CPA Response to DISR Research Development Discussion Paper Mar25.pdf",
+          "size_bytes": 579580,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a4f005076011beddaaf?json=true"
+        }
+      ]
+    },
+    {
+      "number": 120,
+      "respondent": "Brett Jackson",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/120",
+      "attachments": []
+    },
+    {
+      "number": 121,
+      "respondent": "Steve Zanon, Company Director, Proactive Ageing® Pty Ltd.  ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/121",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of R&D (2025) .pdf",
+          "size_bytes": 158485,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a5bce673e71df7a4ed9?json=true"
+        },
+        {
+          "filename": "Strategic Examination of R&D 2025  (Suggestions) .pdf",
+          "size_bytes": 1428248,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a5bd054de7de1437b75?json=true"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/122",
+      "attachments": [
+        {
+          "filename": "R&D incentive submission.pdf",
+          "size_bytes": 16582,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a5cd359e60ab4cea7cc?json=true"
+        }
+      ]
+    },
+    {
+      "number": 123,
+      "respondent": "P J Verschuer",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/123",
+      "attachments": []
+    },
+    {
+      "number": 124,
+      "respondent": "Australian Council of Learned Academies (ACOLA)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/124",
+      "attachments": [
+        {
+          "filename": "ACOLA AETRP Response to SERD Review_270325.pdf",
+          "size_bytes": 344823,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a8bd2e635afe967408d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 125,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/125",
+      "attachments": []
+    },
+    {
+      "number": 126,
+      "respondent": "Merlin Crossley",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/126",
+      "attachments": [
+        {
+          "filename": "MerlinCrossleyResearchSubmission2025.docx",
+          "size_bytes": 41316,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a934474c6025887185e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 127,
+      "respondent": "kylie valentine",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/127",
+      "attachments": [
+        {
+          "filename": "SERD.docx",
+          "size_bytes": 18063,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34a9bc038de759a32b2f8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "respondent": "Paul Klink",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/129",
+      "attachments": [
+        {
+          "filename": "invention-is-out-of-scope-submission.pdf",
+          "size_bytes": 366855,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34aa5db7a3e76a02c6d93?json=true"
+        }
+      ]
+    },
+    {
+      "number": 130,
+      "respondent": "Andy Hogg, ACCESS-NRI",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/130",
+      "attachments": []
+    },
+    {
+      "number": 131,
+      "respondent": "Tim Stroh",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/131",
+      "attachments": [
+        {
+          "filename": "Aus Govt Innovation Submission 2025 03 26 v1.docx",
+          "size_bytes": 320021,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ab264e745a7841ba762?json=true"
+        }
+      ]
+    },
+    {
+      "number": 132,
+      "respondent": "Kreoh Limited Dublin Ireland",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/132",
+      "attachments": []
+    },
+    {
+      "number": 133,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/133",
+      "attachments": []
+    },
+    {
+      "number": 134,
+      "respondent": "Building 4.0 CRC",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/134",
+      "attachments": [
+        {
+          "filename": "Building 4.0 CRC submission FINAL.pdf",
+          "size_bytes": 7413737,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ad943c9a5a737fcb232?json=true"
+        }
+      ]
+    },
+    {
+      "number": 135,
+      "respondent": "Jodie Bradby",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/135",
+      "attachments": []
+    },
+    {
+      "number": 137,
+      "respondent": "Nowchem",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/137",
+      "attachments": [
+        {
+          "filename": "Information for Discussion Paper on Strategic Examination of Research and Development 2025 PDF.pdf",
+          "size_bytes": 273299,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34addb66d55a384cd4626?json=true"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "respondent": "Darcy W.E. Allen, Chris Berg, Aaron M. Lane, and Jason Potts",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/138",
+      "attachments": [
+        {
+          "filename": "Submission to R+D.pdf",
+          "size_bytes": 199480,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ae22b387e77027521cd?json=true"
+        }
+      ]
+    },
+    {
+      "number": 139,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/139",
+      "attachments": [
+        {
+          "filename": "8April25ResponsetoR&Dpaper-final.doc",
+          "size_bytes": 73216,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ae88019c60a001612c3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "respondent": "Academy of the Social Sciences in Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/141",
+      "attachments": [
+        {
+          "filename": "Final_ASSA Submission to SERD.pdf",
+          "size_bytes": 254242,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34aec1b4a4606fe356363?json=true"
+        }
+      ]
+    },
+    {
+      "number": 142,
+      "respondent": "Mathematical Research Institute MATRIX",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/142",
+      "attachments": [
+        {
+          "filename": "MATRIX SERD Submission_FINAL.pdf",
+          "size_bytes": 588322,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34aedd0b61e767ea53ff8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "respondent": "Animal-Free Science Advocacy",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/143",
+      "attachments": [
+        {
+          "filename": "AFSA_SERD.pdf",
+          "size_bytes": 811998,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34aedea62460d35c3a41e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "respondent": "Cattle Australia ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/145",
+      "attachments": [
+        {
+          "filename": "Cattle Australia Submission to R&D Paper.docx",
+          "size_bytes": 77341,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34af212ee25ad48050767?json=true"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "respondent": "Ampcontrol",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/146",
+      "attachments": [
+        {
+          "filename": "Ampcontrol SERD response_090425.pdf",
+          "size_bytes": 265492,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34af2c6f8d602874b1ab5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 147,
+      "respondent": "Baldwin, Chapman and Withers",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/147",
+      "attachments": [
+        {
+          "filename": "RCLsMar24 KB clean.docx",
+          "size_bytes": 34228,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b04051cde7d116c4bfa?json=true"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "respondent": "Ryan Mitchell Wittingslow",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/148",
+      "attachments": []
+    },
+    {
+      "number": 149,
+      "respondent": "GeneEthics",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/149",
+      "attachments": [
+        {
+          "filename": "GeneEthics ONSTA proposal 100425.pdf",
+          "size_bytes": 225342,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b115490f5aeeb5c9616?json=true"
+        },
+        {
+          "filename": "GeneEthics R&D crit medical 230421.pdf",
+          "size_bytes": 179116,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b1157635e7c958f7b84?json=true"
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "respondent": "Cruxes Innovation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/150",
+      "attachments": []
+    },
+    {
+      "number": 151,
+      "respondent": "Australian Organic Limited",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/151",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of RD Submission.pdf",
+          "size_bytes": 398201,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b3008cb9e707ffe747b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/152",
+      "attachments": []
+    },
+    {
+      "number": 153,
+      "respondent": "SPHERE Nursing and Midwifery Academy",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/153",
+      "attachments": [
+        {
+          "filename": "Stategic Examination of Research Development 31 March.pdf",
+          "size_bytes": 1434553,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b35805395a5f181915f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 154,
+      "respondent": "Cement Concrete & Aggregates Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/154",
+      "attachments": [
+        {
+          "filename": "CCAA Submission on the Strategic Examination of Research and Development Discussion Paper - 7 April 2025.pdf",
+          "size_bytes": 258137,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b36db0f1606d39bfea9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 155,
+      "respondent": "Australian Council of Deans of Science",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/155",
+      "attachments": [
+        {
+          "filename": "v5b 250410 ACDS SERD Submission.pdf",
+          "size_bytes": 795631,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b37b81ee60e29d9ed30?json=true"
+        }
+      ]
+    },
+    {
+      "number": 157,
+      "respondent": "Regional Universities Network",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/157",
+      "attachments": [
+        {
+          "filename": "RUN Strategic Examination of R&D.pdf",
+          "size_bytes": 2684299,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b3973002e70dd1eb7c1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 159,
+      "respondent": "Indigenous Land and Sea Corporation ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/159",
+      "attachments": [
+        {
+          "filename": "Indigenous Land and Sea Corporation - Strategic Examination of R&D - 10 April 2025.pdf",
+          "size_bytes": 351445,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b3cf6cbce7ace958fed?json=true"
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "respondent": "Edith Cowan University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/160",
+      "attachments": [
+        {
+          "filename": "SERD Consultation 1 Submission ECU.pdf",
+          "size_bytes": 261897,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b3e7c2ff604cc983450?json=true"
+        }
+      ]
+    },
+    {
+      "number": 161,
+      "respondent": "Bureau of Meteorology",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/161",
+      "attachments": [
+        {
+          "filename": "SERD Submission - BoM - April 2025.pdf",
+          "size_bytes": 196671,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b3e8750a5ad86d9a746?json=true"
+        }
+      ]
+    },
+    {
+      "number": 162,
+      "respondent": "Gilmour Space",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/162",
+      "attachments": [
+        {
+          "filename": "Reforming Australia's R&D Framework.pdf",
+          "size_bytes": 172301,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b3f14db25a0bb377789?json=true"
+        }
+      ]
+    },
+    {
+      "number": 164,
+      "respondent": "Food Safety Research Alliance",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/164",
+      "attachments": []
+    },
+    {
+      "number": 166,
+      "respondent": "Trailblazers",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/166",
+      "attachments": [
+        {
+          "filename": "Combined TB submission to SERD 2025.pdf",
+          "size_bytes": 249366,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b408921f6080e838032?json=true"
+        }
+      ]
+    },
+    {
+      "number": 167,
+      "respondent": "Arena Mars",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/167",
+      "attachments": [
+        {
+          "filename": "Arena Mars - Vision - Apr25 - Email.pdf",
+          "size_bytes": 2449017,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b41abc8c606c8a1aaf3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "respondent": "A/Prof Charlie Nave",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/168",
+      "attachments": [
+        {
+          "filename": "Sovereign_Investor_Data.xlsx",
+          "size_bytes": 452145,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b41d866c5a44ab2c052?json=true"
+        },
+        {
+          "filename": "Strategic Examination of Research and Development_Nave.docx",
+          "size_bytes": 19729,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b41fe0396039678cb4c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 169,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/169",
+      "attachments": [
+        {
+          "filename": "Submission to the Strategic Examination of Research and Development Discussion Paper.pdf",
+          "size_bytes": 114508,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b43642565a333395000?json=true"
+        }
+      ]
+    },
+    {
+      "number": 170,
+      "respondent": "University of Tasmania",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/170",
+      "attachments": [
+        {
+          "filename": "SERD Submission_UTAS - corrected.pdf",
+          "size_bytes": 534492,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c93371d2d7fcb906ae3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 171,
+      "respondent": "Mark Humphery-Jenner",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/171",
+      "attachments": [
+        {
+          "filename": "Submission.pdf",
+          "size_bytes": 71614,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b44a4d006062fffe9a2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 172,
+      "respondent": "University of Canberra",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/172",
+      "attachments": [
+        {
+          "filename": "UniCanberra_Submission_SERD_2025.pdf",
+          "size_bytes": 211448,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b44a835f5a3af501b66?json=true"
+        }
+      ]
+    },
+    {
+      "number": 173,
+      "respondent": "Clarivate Analytics",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/173",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of Research and Development Consultation Response_Clarivate Analytics.pdf",
+          "size_bytes": 401114,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b44e902f5a0b8f9f5e0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 174,
+      "respondent": "Australian Grape and Wine Incorporated",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/174",
+      "attachments": [
+        {
+          "filename": "Industry Science and Resources RD Review Submission_AGW condensed - FINAL.pdf",
+          "size_bytes": 637914,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b45097cf603c02ab0f0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 175,
+      "respondent": "Russell Yardley",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/175",
+      "attachments": [
+        {
+          "filename": "SERD Submission Final - Russell Yardley .pdf",
+          "size_bytes": 115420,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4525fe1e70fdb1ace0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 176,
+      "respondent": "Interactive Games & Entertainment Association (IGEA)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/176",
+      "attachments": [
+        {
+          "filename": "IGEA submission - Strategic Examination of Research and Development (10 Apr 2025).pdf",
+          "size_bytes": 203665,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b456194a60ac6695bff?json=true"
+        }
+      ]
+    },
+    {
+      "number": 177,
+      "respondent": "Cicada Innovations",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/177",
+      "attachments": [
+        {
+          "filename": "SERD Submission - Cicada Innovations.pdf",
+          "size_bytes": 285509,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b45689e25a3ace0c609?json=true"
+        },
+        {
+          "filename": "Cicada+x+Tech23+2024+Insights+Report_Deep_Tech_+Australias_Critical_Technologies.pdf",
+          "size_bytes": 2035260,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b456dbe55ac5733b2cb?json=true"
+        },
+        {
+          "filename": "Australia's+deep+tech+opportunity+-+Insights+from+the+Cicada+Innovations+journey.pdf",
+          "size_bytes": 2795573,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4577c985a067479ca2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 179,
+      "respondent": "Australia’s Food and Beverage Accelerator (FaBA)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/179",
+      "attachments": [
+        {
+          "filename": "Australia’s Food and Beverage Accelerator (FaBA) submission to Strategic Examination of R&D.pdf",
+          "size_bytes": 940868,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4735a7d5a37a6a7995?json=true"
+        }
+      ]
+    },
+    {
+      "number": 180,
+      "respondent": "Campus Plus",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/180",
+      "attachments": [
+        {
+          "filename": "R&D discussion paper submission-compressed.pdf",
+          "size_bytes": 1320177,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b47ad7b85ac0a628ede?json=true"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/181",
+      "attachments": []
+    },
+    {
+      "number": 182,
+      "respondent": "Curtin University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/182",
+      "attachments": [
+        {
+          "filename": "20250401 - Strategic Review of RD response - Curtin University v2.pdf",
+          "size_bytes": 11471076,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b48561a95a21889b8ed?json=true"
+        }
+      ]
+    },
+    {
+      "number": 183,
+      "respondent": "Centre for Policy Development",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/183",
+      "attachments": [
+        {
+          "filename": "Strategic examination of R&D CPD submission.pdf",
+          "size_bytes": 181444,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b490197960cbc10cf05?json=true"
+        }
+      ]
+    },
+    {
+      "number": 184,
+      "respondent": "Astralis",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/184",
+      "attachments": [
+        {
+          "filename": "Astralis Response to SERD_20250410_Summary.pdf",
+          "size_bytes": 111260,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4973abee777607e194?json=true"
+        }
+      ]
+    },
+    {
+      "number": 186,
+      "respondent": "Kevin Fox",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/186",
+      "attachments": [
+        {
+          "filename": "Fox_Submission to the Strategic Examination of Research and Development_FINAL.pdf",
+          "size_bytes": 94650,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4a55c5460004b3d5e5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 187,
+      "respondent": "School of Business UNSW",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/187",
+      "attachments": [
+        {
+          "filename": "SERD Submission_April 10.docx",
+          "size_bytes": 36184,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4acd11d60e974fc5d5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 188,
+      "respondent": "Future Energy Exports CRC",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/188",
+      "attachments": [
+        {
+          "filename": "FEnEx CRC Submission on the Strategic Examination of Research and Direction FINAL.pdf",
+          "size_bytes": 812326,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4adf7006037c9af8b8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 189,
+      "respondent": "Macquarie University Innovation, Strategy and Entrepreneurship Research Centre",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/189",
+      "attachments": [
+        {
+          "filename": "2025_SER_Macquarie University Innovation Strategy and Entrepreneurship Research Centre_final 2.pdf",
+          "size_bytes": 402293,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4ae3e1ce71b93229ae?json=true"
+        }
+      ]
+    },
+    {
+      "number": 190,
+      "respondent": "Cell Therapies Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/190",
+      "attachments": [
+        {
+          "filename": "SERD Cell Therapies Pty Ltd submission final.pdf",
+          "size_bytes": 166928,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4af4970e7411ea59cc?json=true"
+        }
+      ]
+    },
+    {
+      "number": 191,
+      "respondent": "National Small Molecule Drug Discovery Consortium",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/191",
+      "attachments": [
+        {
+          "filename": "SERD response - NSMDDC final.pdf",
+          "size_bytes": 158659,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4b1a8a960ea3fc6791?json=true"
+        }
+      ]
+    },
+    {
+      "number": 192,
+      "respondent": "Water Services Association of Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/192",
+      "attachments": [
+        {
+          "filename": "WSAA-Submission v1.docx",
+          "size_bytes": 34771,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4b5fbcf5ad98c0236e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 194,
+      "respondent": "Spiegare Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/194",
+      "attachments": []
+    },
+    {
+      "number": 195,
+      "respondent": "Institute for Photonics and Advanced Sensing",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/195",
+      "attachments": [
+        {
+          "filename": "IPAS Submission to the SERD.pdf",
+          "size_bytes": 204816,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b51f0e326056ee2e648?json=true"
+        },
+        {
+          "filename": "DIIS009 Photonics Roadmap 2022 - FA WEB.pdf",
+          "size_bytes": 7013753,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b52120df601e39c5da2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 196,
+      "respondent": "Australian Pain Solutions Research Alliance",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/196",
+      "attachments": [
+        {
+          "filename": "APSRA Response to the SERD v2.pdf",
+          "size_bytes": 162186,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b52eda91e7714fe27e8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 198,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/198",
+      "attachments": [
+        {
+          "filename": "gvmt submission.docx",
+          "size_bytes": 24242,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b55d036ce737ce0c0c2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 200,
+      "respondent": "National Industry Innovation Network",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/200",
+      "attachments": [
+        {
+          "filename": "Research Chair Summit Report - Final.pdf",
+          "size_bytes": 5880456,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b5ceccf2e7bf82b742b?json=true"
+        },
+        {
+          "filename": "NIIN Submissionv1.0.pdf",
+          "size_bytes": 10818996,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b5cf4dde602eba9a78f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 201,
+      "respondent": "Nucleate Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/201",
+      "attachments": [
+        {
+          "filename": "Nucleate Australia submission.pdf",
+          "size_bytes": 146942,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b5dc59e25a8beceb1e3?json=true"
+        },
+        {
+          "filename": "aria-corporate-plan-2024.pdf",
+          "size_bytes": 4374483,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b5dc9b09e7bbde30211?json=true"
+        },
+        {
+          "filename": "Alternative funding model reading list_.docx",
+          "size_bytes": 22466,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b5dd44dc60160bb672d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 202,
+      "respondent": "The Australian Mathematical Society",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/202",
+      "attachments": [
+        {
+          "filename": "AustMS-SERD_submission-2025.pdf",
+          "size_bytes": 185969,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b5eee2ede7b6cc05e98?json=true"
+        }
+      ]
+    },
+    {
+      "number": 203,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/203",
+      "attachments": []
+    },
+    {
+      "number": 204,
+      "respondent": "ANU Agrifood Innovation Institute",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/204",
+      "attachments": [
+        {
+          "filename": "AFII submission to SERD_final.pdf",
+          "size_bytes": 368463,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b645196e5a0ebd8f36f?json=true"
+        },
+        {
+          "filename": "NICCR (exNMFCCR) Brochure 2023 digi-sharing.pdf",
+          "size_bytes": 2155176,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b6473f5c602c5f8bbb0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 205,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/205",
+      "attachments": []
+    },
+    {
+      "number": 206,
+      "respondent": "Chris Hocking",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/206",
+      "attachments": [
+        {
+          "filename": "SERD Response to Discussion Paper_CHocking.pdf",
+          "size_bytes": 70946,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b65b0fba60024c1d64e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 207,
+      "respondent": "UNSW AI Institute",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/207",
+      "attachments": [
+        {
+          "filename": "UNSW_AI_institute_SERD submission.pdf",
+          "size_bytes": 205381,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b78626c85aa55f412cd?json=true"
+        }
+      ]
+    },
+    {
+      "number": 208,
+      "respondent": "Australian Crop Breeders",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/208",
+      "attachments": [
+        {
+          "filename": "Australian Crop Breeders Ltd SERD April 2025 Submission.pdf",
+          "size_bytes": 193715,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b785ef1160eaed0fec1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 210,
+      "respondent": "Professor Tim Senden",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/210",
+      "attachments": [
+        {
+          "filename": "Innovation_continuum_Senden.pdf",
+          "size_bytes": 399785,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b7b7bdbe60ff9cbb1c2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 211,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/211",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of Research and Development Powell Submission.pdf",
+          "size_bytes": 90573,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b7d3d59f5abad41c8ea?json=true"
+        }
+      ]
+    },
+    {
+      "number": 212,
+      "respondent": "Australian Council of Graduate Research",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/212",
+      "attachments": [
+        {
+          "filename": "ACGR Response to Strategic Examination of Research and Development Discussion Paper.pdf",
+          "size_bytes": 112590,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b7d5e2f4e7d4c7e8376?json=true"
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/213",
+      "attachments": []
+    },
+    {
+      "number": 214,
+      "respondent": "RSPCA Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/214",
+      "attachments": [
+        {
+          "filename": "2025-04-10 Strategic examination of rsearch and development RSPCA Submission.pdf",
+          "size_bytes": 178904,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b7f69a405ad74f21ab7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 215,
+      "respondent": "Rozetta Institute",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/215",
+      "attachments": [
+        {
+          "filename": "Rozetta_SERD_Response_20250411.docx",
+          "size_bytes": 585116,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b800b13e5ad401436a0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 216,
+      "respondent": "Fisheries Research and Development Corporation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/216",
+      "attachments": [
+        {
+          "filename": "SERD - FRDC cover letter 11 April 2025.pdf",
+          "size_bytes": 150462,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b804b2b65a6f8c2e3d0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "respondent": "NSW Smart Sensing Network",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/217",
+      "attachments": [
+        {
+          "filename": "NSSN Submission to SERD.pdf",
+          "size_bytes": 320755,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b80c942260d71178dd3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "respondent": "Australian National Fabrication Facility",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/218",
+      "attachments": []
+    },
+    {
+      "number": 221,
+      "respondent": "Australian Disability Research Alliance",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/221",
+      "attachments": [
+        {
+          "filename": "Response to R&D Review Australian Disability Research Alliance 10 April.pdf",
+          "size_bytes": 189853,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b82d24bb5af6f3e8fce?json=true"
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "respondent": "Tristonne Forbes @ Pathwize Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/222",
+      "attachments": [
+        {
+          "filename": "Future_Industries_Playbook_Pathwize Submission.pdf",
+          "size_bytes": 933252,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b4a8cdb35a337e9822f?json=true"
+        },
+        {
+          "filename": "Future BioManufacturing Case Study - Playbook.pdf",
+          "size_bytes": 920485,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b83426f160695d3feed?json=true"
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "respondent": "ARC Centre of Excellence for the Weather of the 21st Century",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/223",
+      "attachments": [
+        {
+          "filename": "21stCenturyWeather_Submission-SERD.pdf",
+          "size_bytes": 221833,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b83a83566051af99518?json=true"
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "respondent": "Charles Darwin University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/224",
+      "attachments": [
+        {
+          "filename": "CDU submission - Strategic Examination of R&D.pdf",
+          "size_bytes": 234687,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b83fb74ee7a9202538d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 225,
+      "respondent": "University of the Sunshine Coast",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/225",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of Research and Development - UniSC submission - April 2025.pdf",
+          "size_bytes": 351636,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b840e67360cbd81ba38?json=true"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "respondent": "Open Access Australasia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/226",
+      "attachments": [
+        {
+          "filename": "OAA Submission to Examination of R&D 2025.pdf",
+          "size_bytes": 233228,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b83e5c56e7ba991b2e5?json=true"
+        },
+        {
+          "filename": "OAA Submission to Examination of R&D 2025.pdf",
+          "size_bytes": 233228,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b84171ade7f5f040fef?json=true"
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "respondent": "Seafood Industry Australia ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/227",
+      "attachments": [
+        {
+          "filename": "SIA_Submission_ Strategic Examination of Research and Development 11 April 2025.pdf",
+          "size_bytes": 252805,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b841e3f5e7183054198?json=true"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "respondent": "Australian Mathematical Sciences Institute (AMSI)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/228",
+      "attachments": []
+    },
+    {
+      "number": 229,
+      "respondent": "Cotton Research & Development Corporation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/229",
+      "attachments": [
+        {
+          "filename": "Strategic Examination submission_CRDC FINAL.pdf",
+          "size_bytes": 4563584,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b845bbb3e7c79be4650?json=true"
+        }
+      ]
+    },
+    {
+      "number": 231,
+      "respondent": "Jasper Montana",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/231",
+      "attachments": []
+    },
+    {
+      "number": 232,
+      "respondent": "Sven Rogge",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/232",
+      "attachments": []
+    },
+    {
+      "number": 233,
+      "respondent": "Adrian Barnett",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/233",
+      "attachments": [
+        {
+          "filename": "industry_submission-2025.pdf",
+          "size_bytes": 102032,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b865792f5afd1324801?json=true"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/235",
+      "attachments": []
+    },
+    {
+      "number": 236,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/236",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of Research and Development_Proposal.pdf",
+          "size_bytes": 146960,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8761668e717cc52411?json=true"
+        }
+      ]
+    },
+    {
+      "number": 237,
+      "respondent": "Bruce Chapman",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/237",
+      "attachments": [
+        {
+          "filename": "IndustryCaptureR^0D.docx",
+          "size_bytes": 25436,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b876d0a460d4026c2c0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "respondent": "Robert Lloyd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/238",
+      "attachments": [
+        {
+          "filename": "Submission to Serd with Correction.docx",
+          "size_bytes": 22796,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b878e066e7c02806afe?json=true"
+        },
+        {
+          "filename": "Universities aren't making a lot of money from university research.pdf",
+          "size_bytes": 1805314,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b87900b460fc86ed7cf?json=true"
+        }
+      ]
+    },
+    {
+      "number": 239,
+      "respondent": "University of Queensland",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/239",
+      "attachments": [
+        {
+          "filename": "20250407_UQ_Submission_SERD.pdf",
+          "size_bytes": 334321,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b87a3ea95a8072a7423?json=true"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "respondent": "GSK Australia ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/240",
+      "attachments": [
+        {
+          "filename": "GSK Omjjara case study - Strategic Examination of R&D consultation.pdf",
+          "size_bytes": 243280,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b87a6eaae7f889967a9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "respondent": "Grains Research and Development Corporation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/241",
+      "attachments": [
+        {
+          "filename": "GRDC Submission to Strategic Examination of R&D Review.pdf",
+          "size_bytes": 303353,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b87b9f295a4a491aaa2?json=true"
+        },
+        {
+          "filename": "rdandeplan-2023-28-final-digital.pdf",
+          "size_bytes": 5476779,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b87d0c285a45ff58b25?json=true"
+        }
+      ]
+    },
+    {
+      "number": 242,
+      "respondent": "National Imaging Facility",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/242",
+      "attachments": [
+        {
+          "filename": "NIF SERD Response.pdf",
+          "size_bytes": 143378,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8806b11e70bb7ee20f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 243,
+      "respondent": "Australian Catholic University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/243",
+      "attachments": [
+        {
+          "filename": "ACU_SERD Response.pdf",
+          "size_bytes": 83415,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b88802d660fb2bcd485?json=true"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "respondent": "University of Western Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/244",
+      "attachments": [
+        {
+          "filename": "UWA submission - SERD 2025.pdf",
+          "size_bytes": 167150,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b88d00f85a2d472f4d3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "respondent": "SOFTWARE Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/245",
+      "attachments": [
+        {
+          "filename": "SERD Response.pdf",
+          "size_bytes": 547681,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b89d28e7e7b7bcd81c9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "respondent": "Australian Food and Grocery Council",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/246",
+      "attachments": [
+        {
+          "filename": "Final AFGC Submission R&D 11April2025.pdf",
+          "size_bytes": 467382,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8a189b460260da6b85?json=true"
+        }
+      ]
+    },
+    {
+      "number": 247,
+      "respondent": "Geomastery Advisory Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/247",
+      "attachments": [
+        {
+          "filename": "2025 - 11 April - Strategic Examination of R&D.pdf",
+          "size_bytes": 100833,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8a3f1d36077efdcd0a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 248,
+      "respondent": "Pathology Technology Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/248",
+      "attachments": [
+        {
+          "filename": "PTA response to DISR SERD 11 April 2025.pdf",
+          "size_bytes": 6183658,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8a63ceee7644e69322?json=true"
+        }
+      ]
+    },
+    {
+      "number": 249,
+      "respondent": "James Cook University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/249",
+      "attachments": [
+        {
+          "filename": "JCU Submission to SERD Discussion Paper.pdf",
+          "size_bytes": 241515,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8a94274e7edbda22d9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 250,
+      "respondent": "Dr J Steel",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/250",
+      "attachments": [
+        {
+          "filename": "202504_R&D review_J Steel.pdf",
+          "size_bytes": 119258,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8ae0cf960e55296235?json=true"
+        }
+      ]
+    },
+    {
+      "number": 251,
+      "respondent": "Business Law Section, Law Council of Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/251",
+      "attachments": [
+        {
+          "filename": "2025 04 11 - S - Strategic Examination of Research and Development.pdf",
+          "size_bytes": 248747,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8b69c06600bdfcc549?json=true"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "respondent": "RSM Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/253",
+      "attachments": [
+        {
+          "filename": "2025-04-11- RD strategic review submission.pdf",
+          "size_bytes": 260053,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8b9b930e79526df1ea?json=true"
+        }
+      ]
+    },
+    {
+      "number": 254,
+      "respondent": "International Association of STM Publishers",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/254",
+      "attachments": [
+        {
+          "filename": "20250411_submission_APA_STM_Strategic_Examination_of_Research_and_Devt.pdf",
+          "size_bytes": 264826,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8b5308060420749724?json=true"
+        },
+        {
+          "filename": "AUS_Analysis_APA_STM Submission.pdf",
+          "size_bytes": 761609,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8ba5f2d5a676664a44?json=true"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "respondent": "Association of Australian Medical Research Institutes",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/255",
+      "attachments": [
+        {
+          "filename": "250411 AAMRI submission_SERD Discussion Paper.pdf",
+          "size_bytes": 491189,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8bb132e5a43043120c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 256,
+      "respondent": "Australian Academy of Technological Sciences and Engineering",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/256",
+      "attachments": [
+        {
+          "filename": "SBM 2025-04-11 Strategic Examination of Research and Development submission.pdf",
+          "size_bytes": 283310,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8c4bcdb5a9ddfaa083?json=true"
+        },
+        {
+          "filename": "Practical steps for boosting Australia's innovation ecosystem_FINAL.pdf",
+          "size_bytes": 6278494,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8c59e70e7027c960f1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "respondent": "Accelerating Australian R&D, innovation & industry report commissioned by TechnologyOne",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/257",
+      "attachments": [
+        {
+          "filename": "TechOne SERD_Final Report_11 April 2025.pdf",
+          "size_bytes": 2109616,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8c745b4e7ebbfade03?json=true"
+        }
+      ]
+    },
+    {
+      "number": 258,
+      "respondent": "InGeNA ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/258",
+      "attachments": []
+    },
+    {
+      "number": 260,
+      "respondent": "Digital Health CRC",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/260",
+      "attachments": []
+    },
+    {
+      "number": 262,
+      "respondent": "J. Dougherty, G. Lane, A.J. Mitchell, S. O'Byrne, T. Senden, E. Simpson, T. Smart, E. Williams (Australian National University)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/262",
+      "attachments": [
+        {
+          "filename": "DISR_SERD_response-final.pdf",
+          "size_bytes": 284254,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8d3987160d163f3a47?json=true"
+        }
+      ]
+    },
+    {
+      "number": 263,
+      "respondent": "Cellular Agriculture Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/263",
+      "attachments": [
+        {
+          "filename": "CAA submission - DISR SERD [APR25].docx.pdf",
+          "size_bytes": 330448,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8d4ab88604737032a8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 264,
+      "respondent": "Australian Wool Innovation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/264",
+      "attachments": [
+        {
+          "filename": "FINAL AWI submission to the Strategic Examination R&D - Apr2025.pdf",
+          "size_bytes": 245457,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8d3ea425afac2be41d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 265,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/265",
+      "attachments": [
+        {
+          "filename": "RD_WrittenSubmission_250411.pdf",
+          "size_bytes": 132480,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8daba03e78c45e4cd3?json=true"
+        },
+        {
+          "filename": "Aus VC Investment Stats.xlsx",
+          "size_bytes": 25308,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8db6dcb5a2511f4251?json=true"
+        }
+      ]
+    },
+    {
+      "number": 269,
+      "respondent": "The Australian Plant Phenomics Network.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/269",
+      "attachments": [
+        {
+          "filename": "11 April 2025 APPN Submission to the SERD Review.pdf",
+          "size_bytes": 431514,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8f29e835a562821603?json=true"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/270",
+      "attachments": [
+        {
+          "filename": "20250411 Strategic Examination of R&D discussion paper_submission.docx",
+          "size_bytes": 33332,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8f3a0dd5a982c6e15c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "respondent": "Dairy Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/272",
+      "attachments": [
+        {
+          "filename": "110426_Dairy Australia SERD Submission FINAL.pdf",
+          "size_bytes": 136422,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8fe42b2e7ac6741eae?json=true"
+        },
+        {
+          "filename": "110426_Dairy Australia SERD Submission FINAL.docx",
+          "size_bytes": 1875312,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b8fe647be7154ad1e45?json=true"
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "respondent": "Trailblazer for Recycling & Clean Energy (TRaCE)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/273",
+      "attachments": [
+        {
+          "filename": "R&D Discussion Paper 2025 - TRaCE Submission - submitted 11 April 2025.pdf",
+          "size_bytes": 320687,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9041ad7604cf24d88d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "respondent": "UNSW Energy Institute",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/274",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of R&D discussion paper - UNSW Energy Institute submission - final.pdf",
+          "size_bytes": 195873,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b906b0ac5ad287a0d68?json=true"
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "respondent": "Australian/ NZ Optical Society",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/275",
+      "attachments": []
+    },
+    {
+      "number": 276,
+      "respondent": "Industry Partners of the Trailblazer for Recycling & Clean Energy (TRaCE)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/276",
+      "attachments": [
+        {
+          "filename": "R&D Discussion Paper 2025 - TRaCE INDUSTRY Partner Submission  - submitted 11 April 2025.pdf",
+          "size_bytes": 242712,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b90c3aae5ac510bd3d6?json=true"
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "respondent": "Deakin University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/278",
+      "attachments": [
+        {
+          "filename": "Deakin University Strategic Examination of Research and Development 090425.pdf",
+          "size_bytes": 2275396,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b912bd075a55ba604cc?json=true"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/279",
+      "attachments": []
+    },
+    {
+      "number": 281,
+      "respondent": "Australasian Railway Association",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/281",
+      "attachments": [
+        {
+          "filename": "ARA Submission to Strategic Examination of R&D.pdf",
+          "size_bytes": 584779,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9177f21609074cd5ad?json=true"
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "respondent": "Australian Publishers Association",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/282",
+      "attachments": [
+        {
+          "filename": "20250411_submission_APA_STM_Strategic_Examination_of_Research_and_Devt.pdf",
+          "size_bytes": 264826,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b91785f3e7325e986cb?json=true"
+        },
+        {
+          "filename": "AUS_Analysis_APA_STM Submission.pdf",
+          "size_bytes": 761609,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b917a3f9e736efcb546?json=true"
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "respondent": "Medicines Development for Global Health",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/283",
+      "attachments": []
+    },
+    {
+      "number": 284,
+      "respondent": "Children's Cancer Institute",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/284",
+      "attachments": [
+        {
+          "filename": "Final Children’s Cancer Institute Submission – Strategic Examination of Research and Development.pdf",
+          "size_bytes": 243300,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b91c30585a237a54cd7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "respondent": "National Marine Science Committee",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/285",
+      "attachments": [
+        {
+          "filename": "NMSC R&D Submission 2025.pdf",
+          "size_bytes": 377358,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b91c6f51e71cc822dbe?json=true"
+        }
+      ]
+    },
+    {
+      "number": 286,
+      "respondent": "GrainGrowers",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/286",
+      "attachments": [
+        {
+          "filename": "SERD consultation GrainGrowers 11Apr25.pdf",
+          "size_bytes": 314366,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b91dad5ce76936253cf?json=true"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "respondent": "Australian Hydrogen Council ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/287",
+      "attachments": [
+        {
+          "filename": "250411 AHC submission - Strategic Examination of R&D .pdf",
+          "size_bytes": 233891,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b91fe011e77964a02e3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "respondent": "National PID Strategy Advisory Group",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/288",
+      "attachments": [
+        {
+          "filename": "SERD Response PIDs Advisory Group.docx",
+          "size_bytes": 29153,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b922eb0ee72613fa4a6?json=true"
+        }
+      ]
+    },
+    {
+      "number": 289,
+      "respondent": "Resources Technology and Critical Minerals Trailblazer",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/289",
+      "attachments": [
+        {
+          "filename": "RTCM Trailblazer_Submission_Strategic Examination of Research and Development_Final.pdf",
+          "size_bytes": 549560,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9250a01609d0c0a13e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "respondent": "Australian Urban Research Infrastructure Network",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/291",
+      "attachments": [
+        {
+          "filename": "AURIN Response to the Strategic Examination of Research and Development Discussion Paper 2025 (Final).pdf",
+          "size_bytes": 150435,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b92704695ac29253851?json=true"
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "respondent": "Mitchell, Bu & Gu, Macquarie Business School",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/292",
+      "attachments": [
+        {
+          "filename": "Submission R&D Expert Panel Mitchell, Gu & Bu_Final.pdf",
+          "size_bytes": 257067,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b927c46560b876c7c42?json=true"
+        }
+      ]
+    },
+    {
+      "number": 293,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/293",
+      "attachments": []
+    },
+    {
+      "number": 294,
+      "respondent": "Australian Meat Processor Corporation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/294",
+      "attachments": [
+        {
+          "filename": "AMPC Submission Strategic Examination of RandD.pdf",
+          "size_bytes": 382267,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b92b4e015ab4d0384cf?json=true"
+        }
+      ]
+    },
+    {
+      "number": 295,
+      "respondent": "Australian Business Deans Council",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/295",
+      "attachments": [
+        {
+          "filename": "ABDC submission - SERD consultation - 11 April 2025.pdf",
+          "size_bytes": 158501,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b930fa2e5a288405f9f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 296,
+      "respondent": "One Basin CRC",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/296",
+      "attachments": [
+        {
+          "filename": "Submission to the SERD on Land and Water.pdf",
+          "size_bytes": 147772,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9330fd95a73e2c3b05?json=true"
+        }
+      ]
+    },
+    {
+      "number": 299,
+      "respondent": "SYPAQ Systems",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/299",
+      "attachments": [
+        {
+          "filename": "SYPAQ Systems Submission - Strategic Examination of Research and Development.pdf",
+          "size_bytes": 233700,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b93a967b5ac3c4c4717?json=true"
+        }
+      ]
+    },
+    {
+      "number": 300,
+      "respondent": "Energy Research Institutes Council for Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/300",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of R&D - ERICA submission - final.pdf",
+          "size_bytes": 320782,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b93b17d4609e7b63653?json=true"
+        }
+      ]
+    },
+    {
+      "number": 301,
+      "respondent": "Commonwealth Fisheries Association",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/301",
+      "attachments": []
+    },
+    {
+      "number": 302,
+      "respondent": "CRRDC",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/302",
+      "attachments": [
+        {
+          "filename": "Final CRRDC Joint RDC SERD Submission.pdf",
+          "size_bytes": 247322,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9443f80e71985eab5a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 303,
+      "respondent": "Australasian Society for Stem Cell Research",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/303",
+      "attachments": [
+        {
+          "filename": "SERD_ASSCR submission_final.pdf",
+          "size_bytes": 156778,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b946006a5a9b63af9a2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 305,
+      "respondent": "Australian Academy of the Humanities",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/305",
+      "attachments": [
+        {
+          "filename": "250411-AAH -SERD-submission_final.pdf",
+          "size_bytes": 236876,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b94c880ae7c34d6794e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 306,
+      "respondent": "Southern Cross University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/306",
+      "attachments": [
+        {
+          "filename": "250411 - Southern Cross University - SERD Submission.pdf",
+          "size_bytes": 318580,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b94ea9d95a8dfe0fb58?json=true"
+        }
+      ]
+    },
+    {
+      "number": 307,
+      "respondent": "Engineers Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/307",
+      "attachments": [
+        {
+          "filename": "SERD - Engineers Australia Submission.pdf",
+          "size_bytes": 288327,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b950fc81e7d47bdde0a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 309,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/309",
+      "attachments": []
+    },
+    {
+      "number": 310,
+      "respondent": "EY",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/310",
+      "attachments": [
+        {
+          "filename": "EY Response to the Strategic Examination of Research and Development 2025-11 April 2025.pdf",
+          "size_bytes": 212314,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b95b24c15a152e784d4?json=true"
+        }
+      ]
+    },
+    {
+      "number": 311,
+      "respondent": "Robotics Australia Group",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/311",
+      "attachments": [
+        {
+          "filename": "Robotics Australia Group Submission to Strategic Examination of R&D.pdf",
+          "size_bytes": 366276,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b95ccb9b60f4703b014?json=true"
+        }
+      ]
+    },
+    {
+      "number": 312,
+      "respondent": "Museums Victoria",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/312",
+      "attachments": [
+        {
+          "filename": "Strategic examination of Research and Development - Museums Victoria submission 10 April 2025.pdf",
+          "size_bytes": 238012,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b960bf575ac5b22b0f1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 313,
+      "respondent": "A New Approach",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/313",
+      "attachments": [
+        {
+          "filename": "ANA Submission to DISR - Strategic Examination of R&D.pdf",
+          "size_bytes": 187245,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b962ea9660c3e074820?json=true"
+        }
+      ]
+    },
+    {
+      "number": 314,
+      "respondent": "The EMCR Forum",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/314",
+      "attachments": [
+        {
+          "filename": "EMCR Forum SERD submission_AASReview.pdf",
+          "size_bytes": 880792,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9682dad5a740323d4f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 317,
+      "respondent": "ANDHealth",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/317",
+      "attachments": [
+        {
+          "filename": "20250411-ANDHealth-Strategic Examination of Research and Development -v1.0.pdf",
+          "size_bytes": 368463,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b96e3583602a372dffc?json=true"
+        }
+      ]
+    },
+    {
+      "number": 318,
+      "respondent": "Council of Deans of Nursing and Midwifery (Australia and New Zealand)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/318",
+      "attachments": [
+        {
+          "filename": "250411_sub_FINAL_strategic examination of R&D discussion paper_CDNM.pdf",
+          "size_bytes": 660538,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b96f04ff5ab510fdcb9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 319,
+      "respondent": "NCRIS Directors and CEOs",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/319",
+      "attachments": [
+        {
+          "filename": "250411 SERD Response - NCRIS Directors.pdf",
+          "size_bytes": 387297,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b972d3815a9cec8ba9d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 320,
+      "respondent": "Accord Australasia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/320",
+      "attachments": [
+        {
+          "filename": "Accord submission to SERD Discussion Paper 11-04-2025.pdf",
+          "size_bytes": 801004,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b973d64ee7f28fdfeb0?json=true"
+        }
+      ]
+    },
+    {
+      "number": 321,
+      "respondent": "Intellect Labs",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/321",
+      "attachments": [
+        {
+          "filename": "Submission - Intellect Labs - Strategic Examination of Research and Development.pdf",
+          "size_bytes": 404003,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b97806016003d0aca2e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 322,
+      "respondent": "Australasian Research Management Society (ARMS)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/322",
+      "attachments": [
+        {
+          "filename": "ARMS policy submission DISR-SERD-FINAL.pdf",
+          "size_bytes": 214326,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9750a45e77490f4798?json=true"
+        }
+      ]
+    },
+    {
+      "number": 323,
+      "respondent": "DARE ARC Training Centre",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/323",
+      "attachments": [
+        {
+          "filename": "20250403_ResponseStrategicExaminationR&D.pdf",
+          "size_bytes": 263068,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b97b3525e7fe6add37e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 324,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/324",
+      "attachments": [
+        {
+          "filename": "Submission to SERD Discussion Paper.pdf",
+          "size_bytes": 70948,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b98005715a725744407?json=true"
+        }
+      ]
+    },
+    {
+      "number": 326,
+      "respondent": "KPMG Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/326",
+      "attachments": [
+        {
+          "filename": "KPMG submission_Strategic review of Australia's R&D system.pdf",
+          "size_bytes": 347178,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b98784a55ae101f9893?json=true"
+        }
+      ]
+    },
+    {
+      "number": 327,
+      "respondent": "The Peter Doherty Institute for Infection and Immunity ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/327",
+      "attachments": [
+        {
+          "filename": "(V2) Strategic Examination of Research and Development .pdf",
+          "size_bytes": 122190,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b991d641601d03a259b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 328,
+      "respondent": "National Open Science Taskforce (NOST)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/328",
+      "attachments": [
+        {
+          "filename": "R&D Submission_NOST_Final.pdf",
+          "size_bytes": 244365,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b992f7a3e735d789c4b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 329,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/329",
+      "attachments": []
+    },
+    {
+      "number": 330,
+      "respondent": "Boost Design",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/330",
+      "attachments": [
+        {
+          "filename": "Australian R&D Review  - Boost Design - 11-04-2025.pdf",
+          "size_bytes": 886807,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b996aaca60c2f071c9a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 331,
+      "respondent": "ATN Universities",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/331",
+      "attachments": [
+        {
+          "filename": "ATN Submission - Strategic Examination of R&D - FINAL updated.pdf",
+          "size_bytes": 331995,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c83ce232d7d64b676c7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 332,
+      "respondent": "UNSW Centre for Social Impact",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/332",
+      "attachments": []
+    },
+    {
+      "number": 333,
+      "respondent": "Nicola Purser from BDO",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/333",
+      "attachments": [
+        {
+          "filename": "Response to Strategic Examination of Research and Development discussion paper.pdf",
+          "size_bytes": 180639,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b99beeb6e7758e8e01f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 334,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/334",
+      "attachments": [
+        {
+          "filename": "Strengthening Australia's GMP Capacity for Cell and Gene Therapies.docx",
+          "size_bytes": 14734,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b99ef5ef5a5522740a2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 337,
+      "respondent": "Victor Chang Cardiac Research Institute",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/337",
+      "attachments": [
+        {
+          "filename": "VCCRI's_Response to Australia's Strategic Review of R&D Paper.pdf",
+          "size_bytes": 289448,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9a75f2b5ae24e5fee8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 339,
+      "respondent": "Australian Council of Learned Academies (ACOLA)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/339",
+      "attachments": [
+        {
+          "filename": "2025-04-11 ACOLA Letter to the SERD Panel.pdf",
+          "size_bytes": 225902,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9abc9ac5aa9f4bf0cc?json=true"
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "respondent": "Australian Research Data Commons",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/340",
+      "attachments": [
+        {
+          "filename": "20250411_Submission on the Strategic Review of Research and Development_ARDC.pdf",
+          "size_bytes": 355080,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9b097e36091cc2b871?json=true"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "respondent": "R&D Tax Advisers Association Incorporated",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/341",
+      "attachments": [
+        {
+          "filename": "RDTAA Response to Review of National RD System.pdf",
+          "size_bytes": 543382,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9b0a3f55afa9e8af03?json=true"
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "respondent": "Insurtech Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/342",
+      "attachments": [
+        {
+          "filename": "Insurtech Australia’s Submission to the Strategic Review of R&D.pdf",
+          "size_bytes": 302941,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9afb7d05a201b28b8c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 344,
+      "respondent": "University of Southern Queensland",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/344",
+      "attachments": [
+        {
+          "filename": "UniSQ Submission-Strategic Examination of RD-Final-April2025.pdf",
+          "size_bytes": 221305,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9b3535de7f2bbe60f1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 345,
+      "respondent": "Australasian Fluid Mechanics Society",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/345",
+      "attachments": []
+    },
+    {
+      "number": 347,
+      "respondent": "AgriFutures Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/347",
+      "attachments": [
+        {
+          "filename": "AgriFutures Response to the strategic examination of R&D review.docx",
+          "size_bytes": 36071,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9b7299960ce5663a0d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 348,
+      "respondent": "Group of Eight Advancement Network",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/348",
+      "attachments": [
+        {
+          "filename": "SERD-Go8-Adv-Heads v1.0.pdf",
+          "size_bytes": 199424,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9b951f660d3e842fbd?json=true"
+        }
+      ]
+    },
+    {
+      "number": 349,
+      "respondent": "Australian Museum",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/349",
+      "attachments": [
+        {
+          "filename": "R&D submission_Australian Museum.pdf",
+          "size_bytes": 97162,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9b91feb5ab8058af4f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 350,
+      "respondent": "UNSW Canberra",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/350",
+      "attachments": [
+        {
+          "filename": "UNSW Canberra SERD submission.pdf",
+          "size_bytes": 2523254,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9b8a52de7914303c29?json=true"
+        }
+      ]
+    },
+    {
+      "number": 351,
+      "respondent": "RMIT University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/351",
+      "attachments": [
+        {
+          "filename": "RMIT submission Strategic Examination of Research and Development 11 April 2025.pdf",
+          "size_bytes": 259903,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9973a95e7df88dcf66?json=true"
+        }
+      ]
+    },
+    {
+      "number": 352,
+      "respondent": "Bruce Wilson, Anne-Laure Mention, Kerry O'Connor, EU Centre of Excellence, RMIT University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/352",
+      "attachments": [
+        {
+          "filename": "EU Centre Submission to Federal RD Review 08042025.docx",
+          "size_bytes": 54321,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9bafbe75af2a427b69?json=true"
+        }
+      ]
+    },
+    {
+      "number": 354,
+      "respondent": "ASSEMBLY Steering Group (submitted byby Australian Museums and Galleries Association)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/354",
+      "attachments": [
+        {
+          "filename": "AMaGA_Submission to SERD Discussion Paper_250411.pdf",
+          "size_bytes": 222110,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9bd035c5aca4491aaa?json=true"
+        }
+      ]
+    },
+    {
+      "number": 355,
+      "respondent": "Constantine Frantzeskos",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/355",
+      "attachments": [
+        {
+          "filename": "Constantine Frantzeskos - Australian RD Submission updated.pdf",
+          "size_bytes": 291926,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c9327ebeff81c39e1f2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 356,
+      "respondent": "gemaker",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/356",
+      "attachments": [
+        {
+          "filename": "gemaker SERD submission 11 April 2025.pdf",
+          "size_bytes": 268951,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9bbf95260f9181ca02?json=true"
+        },
+        {
+          "filename": "Capability Paper - gemaker InnovationAus 19 Oct 2023.pdf",
+          "size_bytes": 522082,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9be083560417ee908a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 358,
+      "respondent": "ARC Centre of Excellence in Plants for Space",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/358",
+      "attachments": [
+        {
+          "filename": "P4S response to the strategic examination of R&D.pdf",
+          "size_bytes": 940538,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9c0f8ca5af8ce98137?json=true"
+        }
+      ]
+    },
+    {
+      "number": 359,
+      "respondent": "Water Research Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/359",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of RD WaterRA Whitepaper April 2025 - submitted.pdf",
+          "size_bytes": 485916,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9c388a0e715b6e7eec?json=true"
+        }
+      ]
+    },
+    {
+      "number": 360,
+      "respondent": "Australia's Cell & Gene Catalyst | AusBiotech & Medicines Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/360",
+      "attachments": [
+        {
+          "filename": "Australia's Cell & Gene Catalyst_SERD submission.pdf",
+          "size_bytes": 327700,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9c3fca8e788e63e7aa?json=true"
+        },
+        {
+          "filename": "Australia's Cell and Gene Catalyst_Pre-Budget Submission 2025.pdf",
+          "size_bytes": 338016,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9c47b0ce76aa8fcd4b?json=true"
+        },
+        {
+          "filename": "SBM_20240223_Cell  Gene Catalyst_HTA Review_Consult 2_final.pdf",
+          "size_bytes": 103871,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9c4c04be775d2a6548?json=true"
+        }
+      ]
+    },
+    {
+      "number": 363,
+      "respondent": "University of Melbourne",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/363",
+      "attachments": [
+        {
+          "filename": "Final - SERD submission 11.4.25.pdf",
+          "size_bytes": 560016,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9c932a6e724c541b23?json=true"
+        }
+      ]
+    },
+    {
+      "number": 364,
+      "respondent": "Australian Meat Industry Council ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/364",
+      "attachments": [
+        {
+          "filename": "AMIC Submission - Strategic Examination of Research and Development.pdf",
+          "size_bytes": 118025,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9cbd6b45aa703021a5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 365,
+      "respondent": "Merck Life Science Australia and New Zealand",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/365",
+      "attachments": [
+        {
+          "filename": "Australia R&D Submission, Merck.pdf",
+          "size_bytes": 192239,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9cc9f4a5ad19dae3de?json=true"
+        }
+      ]
+    },
+    {
+      "number": 366,
+      "respondent": "BioNSW",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/366",
+      "attachments": [
+        {
+          "filename": "BioNSW Response to Australian Govt Strategic Evaluation of R^0D 110425 Final.pdf",
+          "size_bytes": 136425,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9d0d436e7e6f330a55?json=true"
+        }
+      ]
+    },
+    {
+      "number": 368,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/368",
+      "attachments": []
+    },
+    {
+      "number": 369,
+      "respondent": "WEHI",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/369",
+      "attachments": [
+        {
+          "filename": "SERD_submission_WEHI_Att1.docx",
+          "size_bytes": 181943,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9d5cd9260f18c0e25f?json=true"
+        },
+        {
+          "filename": "SERD_submission_WEHI_Att2.docx",
+          "size_bytes": 187812,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9d5e10e5a768eaf3a3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 370,
+      "respondent": "Sylvia Tulloch AM",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/370",
+      "attachments": [
+        {
+          "filename": "Submission to the Strategic Examination of R&D 2025.pdf",
+          "size_bytes": 46889,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9d53acb608a882dd7a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 371,
+      "respondent": "Plant Health Australia Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/371",
+      "attachments": [
+        {
+          "filename": "PHA response to R_D discussion paper_ Final.pdf",
+          "size_bytes": 371505,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9d9c8805a1801e9251?json=true"
+        },
+        {
+          "filename": "AgrResearchDeveloInvestmentAustralia_v1.1.0.pdf",
+          "size_bytes": 1232258,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9d9e5a55aea128309c?json=true"
+        },
+        {
+          "filename": "2020-National-Plant-Biosecurity-Status-Report.pdf",
+          "size_bytes": 15835598,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9d9fba8e727ae8a153?json=true"
+        }
+      ]
+    },
+    {
+      "number": 372,
+      "respondent": "Wrays IP",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/372",
+      "attachments": [
+        {
+          "filename": "250411 Open for publication - Wrays submission - Strategic Examination of Australias R and D System.pdf",
+          "size_bytes": 285274,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9db6113e71fe798098?json=true"
+        }
+      ]
+    },
+    {
+      "number": 373,
+      "respondent": "CropLife Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/373",
+      "attachments": [
+        {
+          "filename": "20250411_R&D-discussion_submission_FINAL.pdf",
+          "size_bytes": 854496,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9df21905a03dd9b5d9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 375,
+      "respondent": "Safeguarding Australia through Biotechnology Response and Engagement (SABRE) Alliance",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/375",
+      "attachments": [
+        {
+          "filename": "SABRE Response to SERD.pdf",
+          "size_bytes": 300583,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34b9eb5ad96076040bace?json=true"
+        }
+      ]
+    },
+    {
+      "number": 376,
+      "respondent": "Dieter Hamprecht",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/376",
+      "attachments": []
+    },
+    {
+      "number": 379,
+      "respondent": "Prof Anton van den Hengel",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/379",
+      "attachments": [
+        {
+          "filename": "KAIG_Response to_Strategic Examination of RD-discussion-11-04-2025.pdf",
+          "size_bytes": 410357,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba1ff56b605264865b1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 380,
+      "respondent": "Evolv3",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/380",
+      "attachments": [
+        {
+          "filename": "Response Letter for Strategic R&D Review - Evolv3 110425.pdf",
+          "size_bytes": 395238,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba33c46360fef4288eb?json=true"
+        }
+      ]
+    },
+    {
+      "number": 381,
+      "respondent": "DMTC Limited",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/381",
+      "attachments": [
+        {
+          "filename": "20250411 DMTC submission - SERD 2025.pdf",
+          "size_bytes": 313986,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba33be1f5a3b9d59a4c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 382,
+      "respondent": "Giuseppe Boemo, Seed Space Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/382",
+      "attachments": [
+        {
+          "filename": "2025.04.11 - Seed Space - R&D Strategic Review - Dept of Industry, Science and Resources - Submission.pdf",
+          "size_bytes": 480277,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba39d60ae7205b1ec9b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 383,
+      "respondent": "R&D Certainty Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/383",
+      "attachments": [
+        {
+          "filename": "Response to R&D Review.docx",
+          "size_bytes": 143865,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba3c55a2e71d926f918?json=true"
+        }
+      ]
+    },
+    {
+      "number": 385,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/385",
+      "attachments": [
+        {
+          "filename": "Submission to R&D strategic review_with references.docx",
+          "size_bytes": 37829,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba5de7125a7d1e963a9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 387,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/387",
+      "attachments": []
+    },
+    {
+      "number": 388,
+      "respondent": "Tricorian Life Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/388",
+      "attachments": [
+        {
+          "filename": "Submission to the Australian Government’s Strategic Examination of R&D 2025.pdf",
+          "size_bytes": 240493,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba94714fe7f6b640815?json=true"
+        }
+      ]
+    },
+    {
+      "number": 389,
+      "respondent": "Australian Institute of Marine Science (AIMS)",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/389",
+      "attachments": [
+        {
+          "filename": "AIMS_StrategicExaminationRD2025.pdf",
+          "size_bytes": 329629,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ba9c9a5e5a1c25fc6cf?json=true"
+        }
+      ]
+    },
+    {
+      "number": 390,
+      "respondent": "Anonymous",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/390",
+      "attachments": [
+        {
+          "filename": "The Strategic Examination of Research and Development Discussion Paper….pdf",
+          "size_bytes": 23131,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34baa071b1607ef1fa680?json=true"
+        },
+        {
+          "filename": "ivan-robert-kennedy-id-240002-redacted.pdf",
+          "size_bytes": 275771,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34baa13199e7a9df11055?json=true"
+        },
+        {
+          "filename": "Photo 7.pdf",
+          "size_bytes": 10906851,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34baa44b1f609d4147bb8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 392,
+      "respondent": "Australian-French Association for Research and Innovation (AFRAN) Inc.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/392",
+      "attachments": [
+        {
+          "filename": "2025090409 AFRAN SERD submission.pdf",
+          "size_bytes": 178457,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34baf7efe3e711e1fa838?json=true"
+        }
+      ]
+    },
+    {
+      "number": 393,
+      "respondent": "Astronomy Australia Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/393",
+      "attachments": [
+        {
+          "filename": "AAL SERD Submission Letter-11 April 2025.pdf",
+          "size_bytes": 166532,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34baff2ceb5a772ae945a?json=true"
+        },
+        {
+          "filename": "AAL NCGP Review Submission - 11 April 2025  (1).pdf",
+          "size_bytes": 182742,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34baff6a8760f8bb4fd91?json=true"
+        }
+      ]
+    },
+    {
+      "number": 395,
+      "respondent": "Tonicmedia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/395",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of R&D review submission Tonicmedia.pdf",
+          "size_bytes": 48422,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34bb0d7fc560f16e5d1b5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 397,
+      "respondent": "Phenomics Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/397",
+      "attachments": []
+    },
+    {
+      "number": 411,
+      "respondent": "Dr Cathy Foley",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/411",
+      "attachments": [
+        {
+          "filename": "Response to the strategic examination of the research and development discussion paper from CP Foley.docx",
+          "size_bytes": 759470,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c8013fc1ffe210f5293?json=true"
+        }
+      ]
+    },
+    {
+      "number": 412,
+      "respondent": "Innovative Research Universities",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/412",
+      "attachments": [
+        {
+          "filename": "IRU SERD Submission, April 2025.pdf",
+          "size_bytes": 334198,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c8290ce6d4c960ada65?json=true"
+        }
+      ]
+    },
+    {
+      "number": 413,
+      "respondent": "Martin. U Ripple, ANCA Group",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/413",
+      "attachments": [
+        {
+          "filename": "20250414 - Submission following RandD Roundtable - April 2025.docx",
+          "size_bytes": 25619,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c88941ccd4bc087ea07?json=true"
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "respondent": "Cooperative Research Australia ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/415",
+      "attachments": [
+        {
+          "filename": "Cooperative Research Australia Submission for SERD.pdf",
+          "size_bytes": 470232,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c8d4ffadff70746e8ad?json=true"
+        },
+        {
+          "filename": "Combined CRA Attachments A to H.pdf",
+          "size_bytes": 21364412,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil379a3bdc124429f13d86d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "respondent": "National Farmers' Federation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/416",
+      "attachments": [
+        {
+          "filename": "NFF submission to Strategic Examination of R&D 2025 FINAL.pdf",
+          "size_bytes": 892713,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c90eb3ccd4cc62bb53c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 417,
+      "respondent": "UNSW Sydney",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/417",
+      "attachments": [
+        {
+          "filename": "UNSW Sydney Submission - Strategic Examination R&D.pdf",
+          "size_bytes": 815151,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c9400dcad453bf3fff7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 418,
+      "respondent": "Australian Pork Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/418",
+      "attachments": [
+        {
+          "filename": "APL Sub_SERD (Final) Signed.pdf",
+          "size_bytes": 323477,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c94e7757d7269694d9a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 419,
+      "respondent": "Manufacturing Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/419",
+      "attachments": [
+        {
+          "filename": "250408_MA Submission_Review of Australia's R&D System.pdf",
+          "size_bytes": 4232103,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c9f8ec75d42f61c1a82?json=true"
+        }
+      ]
+    },
+    {
+      "number": 420,
+      "respondent": "Energy Efficiency Council",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/420",
+      "attachments": [
+        {
+          "filename": "2025 Strategic Examination of R&D discussion paper - EEC Sub.pdf",
+          "size_bytes": 229648,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34c9ff1e2fd761d5d077c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 421,
+      "respondent": "SERD Review - Indigenous Professoriate of Western Sydney University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/421",
+      "attachments": [
+        {
+          "filename": "SERD - WSU Indigenous Professoriate discussion paper response.pdf",
+          "size_bytes": 571431,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34ccc499fcc1217f00151?json=true"
+        }
+      ]
+    },
+    {
+      "number": 422,
+      "respondent": "The Kids Research Institute Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/422",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of R  D April 2025 - signed by JC 14.04.2025.pdf",
+          "size_bytes": 257780,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34cd6d00e2c55859c7d42?json=true"
+        }
+      ]
+    },
+    {
+      "number": 423,
+      "respondent": "CSIRO",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/423",
+      "attachments": [
+        {
+          "filename": "CSIRO submission to SERD Consultation.pdf",
+          "size_bytes": 3122488,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34cddd19749ce551fd8cd?json=true"
+        }
+      ]
+    },
+    {
+      "number": 425,
+      "respondent": "Chamber of Minerals and Energy of Western Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/425",
+      "attachments": [
+        {
+          "filename": "CME - Submission to the Strategic R&D Review.pdf",
+          "size_bytes": 365289,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34cea35f089c423dfb99f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 426,
+      "respondent": "Research Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/426",
+      "attachments": [
+        {
+          "filename": "Research Australia SERD Submission April 2025 Final.pdf",
+          "size_bytes": 645886,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34cf6d6e55c1d550913a9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 427,
+      "respondent": "Knowledge Commercialisation Australiasia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/427",
+      "attachments": [
+        {
+          "filename": "KCA Submission to the Strategic Examination of Research and Development discussion paper 2025.pdf",
+          "size_bytes": 288425,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d21e19b8c1000b02480?json=true"
+        }
+      ]
+    },
+    {
+      "number": 428,
+      "respondent": "Group of Eight",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/428",
+      "attachments": [
+        {
+          "filename": "2025-04-15 Go8 Submission SERD Discussion Paper.pdf",
+          "size_bytes": 800325,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d227f346c5eb24672d3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 429,
+      "respondent": "Office of the Chief Scientist & Engineer, NSW Government",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/429",
+      "attachments": [
+        {
+          "filename": "A7876171 - SERD NSW Government Submission.pdf",
+          "size_bytes": 325663,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d240a30c9c178200154?json=true"
+        }
+      ]
+    },
+    {
+      "number": 430,
+      "respondent": "Australian Industry Group",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/430",
+      "attachments": [
+        {
+          "filename": "serd_final_15042025.pdf",
+          "size_bytes": 806284,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d243ec23c5d4ee8b2d9?json=true"
+        }
+      ]
+    },
+    {
+      "number": 431,
+      "respondent": "Western Sydney University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/431",
+      "attachments": [
+        {
+          "filename": "SERD - WSU Response.pdf",
+          "size_bytes": 339639,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d270074c9c72f11aa81?json=true"
+        }
+      ]
+    },
+    {
+      "number": 432,
+      "respondent": "Adelaide University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/432",
+      "attachments": [
+        {
+          "filename": "Adelaide University Submission SERD Discussion Paper.pdf",
+          "size_bytes": 248882,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d292f067c1106693269?json=true"
+        },
+        {
+          "filename": "Adelaide University SERD submission Case Studies.pdf",
+          "size_bytes": 233622,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d2933eb99c87f3df097?json=true"
+        }
+      ]
+    },
+    {
+      "number": 433,
+      "respondent": "Queensland University of Technology",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/433",
+      "attachments": [
+        {
+          "filename": "QUT submission to the Strategic Examination of R&D.pdf",
+          "size_bytes": 263257,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d2a3b5309c640ef0c6c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 434,
+      "respondent": "The University of Technology Sydney",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/434",
+      "attachments": [
+        {
+          "filename": "20250416 UTS submission to SERD.pdf",
+          "size_bytes": 5741010,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d2afc4dfc5159682cb2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 436,
+      "respondent": "Australian Academy of Science",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/436",
+      "attachments": [
+        {
+          "filename": "AAS SERD submission 16042025.pdf",
+          "size_bytes": 697087,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d2f14462c17456951a5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 437,
+      "respondent": "University of Newcastle",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/437",
+      "attachments": [
+        {
+          "filename": "UON SERD Submission_20250416_Version to upload.docx",
+          "size_bytes": 430778,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d35040dfc5ddf6078e4?json=true"
+        }
+      ]
+    },
+    {
+      "number": 438,
+      "respondent": "Australian Information Industry Association",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/438",
+      "attachments": [
+        {
+          "filename": "2025-04-11  Strategic Examination of Research and Development - final.pdf",
+          "size_bytes": 378611,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d36d5665c117e46d084?json=true"
+        }
+      ]
+    },
+    {
+      "number": 439,
+      "respondent": "SmartCrete CRC",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/439",
+      "attachments": [
+        {
+          "filename": "Submission_SERD - SmartCrete CRC.pdf",
+          "size_bytes": 604072,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d39e82b8c1ceab31676?json=true"
+        },
+        {
+          "filename": "Attachment 1. Concrete Futures Australia Proposal_March 2025.pdf",
+          "size_bytes": 5540601,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d39e9e74c53b508ec8e?json=true"
+        }
+      ]
+    },
+    {
+      "number": 440,
+      "respondent": "Main Sequence",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/440",
+      "attachments": [
+        {
+          "filename": "Main Sequence SERD Discussion Paper response 1.pdf",
+          "size_bytes": 357353,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil361233037cd45e0ae6696?json=true"
+        }
+      ]
+    },
+    {
+      "number": 441,
+      "respondent": "Business Council of Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/441",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of R&D - BCA Submission - for publication.pdf",
+          "size_bytes": 9158106,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d74ebd469c960b1bf67?json=true"
+        }
+      ]
+    },
+    {
+      "number": 442,
+      "respondent": "Resmed",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/442",
+      "attachments": [
+        {
+          "filename": "2025.04 (FINAL) Resmed SERD Submission with Brett's signature.pdf",
+          "size_bytes": 328191,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d74f4550c5b7c24cad8?json=true"
+        }
+      ]
+    },
+    {
+      "number": 443,
+      "respondent": "Tasmanian State Government",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/443",
+      "attachments": [
+        {
+          "filename": "SUBMISSION - Robyn Denholm from Minister Ogilvie (TAS) - Strategic Examination of Research and Development.pdf",
+          "size_bytes": 217108,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d751a7269c70a41454f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 444,
+      "respondent": "NSW ACT Deputy Vice-Chancellors Research",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/444",
+      "attachments": [
+        {
+          "filename": "NSW ACT DVC Research_SERD_Feedback_17042025.pdf",
+          "size_bytes": 611074,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d761de48c5568c4b623?json=true"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "respondent": "Charles Sturt University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/445",
+      "attachments": [
+        {
+          "filename": "250417 Charles Sturt University Submission SERD.pdf",
+          "size_bytes": 437598,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d773338b9ca67bb92e2?json=true"
+        }
+      ]
+    },
+    {
+      "number": 446,
+      "respondent": "Council of Australian Posgraduate Associations Inc.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/446",
+      "attachments": [
+        {
+          "filename": "SERD CAPA.pdf",
+          "size_bytes": 10726720,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d7940e46c1af974b93b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 447,
+      "respondent": "FinTech Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/447",
+      "attachments": [
+        {
+          "filename": "FinTech Australia Submission - Strategic Examination of R&D .pdf",
+          "size_bytes": 401194,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d79ae287c1680453639?json=true"
+        }
+      ]
+    },
+    {
+      "number": 448,
+      "respondent": "Macquarie University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/448",
+      "attachments": [
+        {
+          "filename": "Macquarie University R&D submission 20250417.pdf",
+          "size_bytes": 612973,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d7c371669c862c09b36?json=true"
+        }
+      ]
+    },
+    {
+      "number": 449,
+      "respondent": "Medicines Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/449",
+      "attachments": [
+        {
+          "filename": "20250416 Medicines Australia - Strategic Examination of RnD FINAL.docx",
+          "size_bytes": 3293155,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d7ddd11bc569d4f60d6?json=true"
+        }
+      ]
+    },
+    {
+      "number": 450,
+      "respondent": "La Trobe University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/450",
+      "attachments": [
+        {
+          "filename": "La Trobe University_Strategic Examination of Research and Development_April 2025.pdf",
+          "size_bytes": 110192,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d7f2d02a9ca0f6c8b44?json=true"
+        }
+      ]
+    },
+    {
+      "number": 451,
+      "respondent": "The Western Australian Farmers Federation",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/451",
+      "attachments": [
+        {
+          "filename": "Final WAFarmers Submission to the Strategic Examination of Australia RDCs.pdf",
+          "size_bytes": 152375,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d802aa03c50078578f7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 453,
+      "respondent": "Monash University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/453",
+      "attachments": [
+        {
+          "filename": "Monash University SERD response 170425.pdf",
+          "size_bytes": 685473,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d8219084c5e71ae8b64?json=true"
+        }
+      ]
+    },
+    {
+      "number": 454,
+      "respondent": "Lowitja Institute",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/454",
+      "attachments": [
+        {
+          "filename": "Lowitja Institute_Strategic Examination of Research and development submission_April 2025.pdf",
+          "size_bytes": 204735,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d8250ce9c17713709cf?json=true"
+        }
+      ]
+    },
+    {
+      "number": 455,
+      "respondent": "Australian Council of Trade Unions",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/455",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of Research and Development - ACTU Submission.pdf",
+          "size_bytes": 476843,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d82b4934c18cdb5c84b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 456,
+      "respondent": "Responsible Wagering Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/456",
+      "attachments": [
+        {
+          "filename": "RWA Submission - Strategic Examination of Research and Development System - April 2025.pdf",
+          "size_bytes": 438698,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d8323fec9c0aec2c123?json=true"
+        }
+      ]
+    },
+    {
+      "number": 460,
+      "respondent": "Science & Technology Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/460",
+      "attachments": [
+        {
+          "filename": "STA Submission - Strategic Examination of R&D.pdf",
+          "size_bytes": 961418,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34d88a4b00c5ec2700339?json=true"
+        }
+      ]
+    },
+    {
+      "number": 463,
+      "respondent": "Australian Dairy Farmers",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/463",
+      "attachments": [
+        {
+          "filename": "18.4.2025 ADF Submission - Strategic Examination of RD .pdf",
+          "size_bytes": 308257,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34dc5a605afe4b9ed0cff?json=true"
+        }
+      ]
+    },
+    {
+      "number": 464,
+      "respondent": "The University of Sydney",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/464",
+      "attachments": [
+        {
+          "filename": "USyd Response to SERD Discussion Paper April 2025.pdf",
+          "size_bytes": 196184,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34dd61e296e050890c563?json=true"
+        }
+      ]
+    },
+    {
+      "number": 465,
+      "respondent": "The University of Wollongong",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/465",
+      "attachments": []
+    },
+    {
+      "number": 466,
+      "respondent": "Mallee Regional Innovation Centre",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/466",
+      "attachments": [
+        {
+          "filename": "Mallee Regional Innovatoin Centre_Strategic Examination of R&D April 2025.pdf",
+          "size_bytes": 436454,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34de056d24fea9121bd6f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 467,
+      "respondent": "Tech Council of Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/467",
+      "attachments": [
+        {
+          "filename": "April 2025 - TCA Submission - R&D review.pdf",
+          "size_bytes": 550007,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34de3dbc076908e34260c?json=true"
+        }
+      ]
+    },
+    {
+      "number": 468,
+      "respondent": "Medical Technology Association of Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/468",
+      "attachments": [
+        {
+          "filename": "SERD MTAA submission 18 April.pdf",
+          "size_bytes": 886953,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34de90e17b13936d7d2c1?json=true"
+        }
+      ]
+    },
+    {
+      "number": 469,
+      "respondent": "ANU Institute for Space",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/469",
+      "attachments": [
+        {
+          "filename": "ANU InSpace Response to SERD discussion paper apr 2025.pdf",
+          "size_bytes": 71606,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34dfcb139a83e8388dcc4?json=true"
+        }
+      ]
+    },
+    {
+      "number": 470,
+      "respondent": "The Australian National University",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/470",
+      "attachments": [
+        {
+          "filename": "ANUresponsetoSERDReview2025.pdf",
+          "size_bytes": 319016,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34e720a064f83212242c3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 472,
+      "respondent": "John Cleeland",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/472",
+      "attachments": [
+        {
+          "filename": "Transport.docx",
+          "size_bytes": 6287,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f183dc6c6994d49d09d?json=true"
+        },
+        {
+          "filename": "Metrino short pitch v37 ($1-275M).pdf",
+          "size_bytes": 5193817,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f184f15afe330f0679a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 473,
+      "respondent": "AusBiotech",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/473",
+      "attachments": [
+        {
+          "filename": "AusBiotech submission for SERD_April_2025.pdf",
+          "size_bytes": 249223,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f1c90957697bb1bb9fc?json=true"
+        },
+        {
+          "filename": "AusBiotech and MTPConnect 2025-26 Pre-Budget Submission.pdf",
+          "size_bytes": 1441919,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f1c9c075fed115a0ef7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 474,
+      "respondent": "The Australian Chamber of Commerce and Industry ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/474",
+      "attachments": [
+        {
+          "filename": "250417_SERD_ACCI_Submission.pdf",
+          "size_bytes": 741465,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f20ed85169cecf0f59a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 475,
+      "respondent": "NSW Farmers Association",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/475",
+      "attachments": [
+        {
+          "filename": "20250422 - NSW Farmers Association Submission - Strategic Examination of Australia's R and D System.pdf",
+          "size_bytes": 664995,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f21a31a1feff6577c57?json=true"
+        }
+      ]
+    },
+    {
+      "number": 476,
+      "respondent": "Minerals Council of Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/476",
+      "attachments": [
+        {
+          "filename": "MCA submission to the R&D Strategic Review 2025.pdf",
+          "size_bytes": 284969,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f2333b89fedf993c9e7?json=true"
+        }
+      ]
+    },
+    {
+      "number": 477,
+      "respondent": "PharmaGreen Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/477",
+      "attachments": []
+    },
+    {
+      "number": 478,
+      "respondent": "National Aboriginal and Torres Strait Islander Higher Education Consortium",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/478",
+      "attachments": [
+        {
+          "filename": "NATSIHEC R&D SUBMISSION.pdf",
+          "size_bytes": 214927,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f2e6b88c69265ffb67d?json=true"
+        }
+      ]
+    },
+    {
+      "number": 479,
+      "respondent": "Indigenous Business Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/479",
+      "attachments": [
+        {
+          "filename": "IBA Submission - DISR R&D Review - 17 April 2025 - FINAL.pdf",
+          "size_bytes": 265397,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f659f465fea7c8f8fd3?json=true"
+        }
+      ]
+    },
+    {
+      "number": 481,
+      "respondent": "North Australia Beef Research Council ",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/481",
+      "attachments": [
+        {
+          "filename": "NABRC submission.docx",
+          "size_bytes": 43723,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34f6a46204f89641428fb?json=true"
+        }
+      ]
+    },
+    {
+      "number": 482,
+      "respondent": "Chris Armstrong DVCR UNE",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/482",
+      "attachments": []
+    },
+    {
+      "number": 483,
+      "respondent": "Novartis Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/483",
+      "attachments": [
+        {
+          "filename": "Novartis Submission to the Strategic Examination of Research and Development.pdf",
+          "size_bytes": 756627,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil34fc96023ec816d78e23a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 398,
+      "respondent": "Powering Australia",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/398",
+      "attachments": [
+        {
+          "filename": "SERD - Powering Australia Response to discussion paper.pdf",
+          "size_bytes": 174968,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil35113bfba9c88bfd6bda5?json=true"
+        }
+      ]
+    },
+    {
+      "number": 400,
+      "respondent": "ANTSO response to SERD 2025",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/400",
+      "attachments": [
+        {
+          "filename": "ANSTO Submission - Strategic Examination of Australia’s R&D System 2025.pdf",
+          "size_bytes": 987952,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil35114193f36538ab6946a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 401,
+      "respondent": "Catherine Livingstone - Response to SERD Discussion Paper",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/401",
+      "attachments": [
+        {
+          "filename": "SERD Submission  - Catherine Livingstone.docx",
+          "size_bytes": 37854,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil353473c231622f1d8357f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 402,
+      "respondent": "Startup WA",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/402",
+      "attachments": [
+        {
+          "filename": "Strategic Examination of R&D - StartupWA submission - FINAL.pdf",
+          "size_bytes": 536802,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil353475f0b9727f19acf1f?json=true"
+        }
+      ]
+    },
+    {
+      "number": 403,
+      "respondent": "Australian Academy of Health and Medical Sciences",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/403",
+      "attachments": [
+        {
+          "filename": "AAHMS Response to SERD Discission Paper.pdf",
+          "size_bytes": 280069,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil353478a04b15b7002067b?json=true"
+        }
+      ]
+    },
+    {
+      "number": 405,
+      "respondent": "Australian Research Council",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/405",
+      "attachments": [
+        {
+          "filename": "ARC Submission to SERD.pdf",
+          "size_bytes": 365839,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3567cc393e08367fdc587?json=true"
+        },
+        {
+          "filename": "Correspondence ARC Board Chair to SERD Chair (002).pdf",
+          "size_bytes": 217133,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3567cc4b7cabf9d76af4a?json=true"
+        }
+      ]
+    },
+    {
+      "number": 406,
+      "respondent": "Google",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/406",
+      "attachments": [
+        {
+          "filename": "FINAL SERD - Google Submission.pdf",
+          "size_bytes": 376949,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil35f8dbaac513bbd3a1de6?json=true"
+        }
+      ]
+    },
+    {
+      "number": 407,
+      "respondent": "Garrett Upstill and Thomas H Spurling",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/407",
+      "attachments": [
+        {
+          "filename": "SERD Submission May 25.docx",
+          "size_bytes": 781448,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3611fce53b257d9497bfe?json=true"
+        }
+      ]
+    },
+    {
+      "number": 408,
+      "respondent": "Bill Ranken",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/408",
+      "attachments": [
+        {
+          "filename": "Revised Letter and Submission To THE R and D Inquiry Panel from Bill ranken 9 April 2025 copy.pdf",
+          "size_bytes": 232336,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil36305529a4117298fe1fb?json=true"
+        }
+      ]
+    },
+    {
+      "number": 409,
+      "respondent": "Michael Johnson Associates Pty Ltd",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/409",
+      "attachments": [
+        {
+          "filename": "2025 SERD Submission.pdf",
+          "size_bytes": 688172,
+          "public_link_endpoint": "https://au.system.converlens.com/files/au_ind/link/fil3645176c837801924b395?json=true"
+        }
+      ]
+    }
+  ]
+}

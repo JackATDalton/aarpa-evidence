@@ -1,0 +1,9 @@
+SELECT ?p ?pLabel ?birthCountryLabel ?award ?awardLabel ?year ?edu ?eduLabel ?degLabel WHERE {
+  ?p wdt:P31 wd:Q5; p:P69 ?es. ?es ps:P69 ?edu. ?edu wdt:P17 wd:Q408.
+  OPTIONAL { ?es pq:P512 ?deg }
+  ?p p:P166 ?as. ?as ps:P166 ?award. OPTIONAL { ?as pq:P585 ?t. BIND(YEAR(?t) AS ?year) }
+  ?award rdfs:label ?al. FILTER(LANG(?al)="en")
+  FILTER(REGEX(?al, "^(Nobel Prize in|Fields Medal|Turing Award|Abel Prize|Wolf Prize|Albert Lasker|Lasker|Breakthrough Prize|Crafoord Prize|Kavli Prize|Shaw Prize|Copley Medal|Japan Prize|Canada Gairdner|Royal Medal|Dirac Medal|Gruber)"))
+  OPTIONAL { ?p wdt:P19/wdt:P17 ?birthCountry }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

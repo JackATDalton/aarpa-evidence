@@ -1,0 +1,5 @@
+SELECT DISTINCT ?pLabel ?awardLabel ?eduLabel WHERE {
+  VALUES ?award { wd:Q28835 wd:Q185667 wd:Q193556 wd:Q38104 wd:Q44585 wd:Q80061 wd:Q47170 }
+  ?p wdt:P166 ?award; wdt:P69 ?edu. ?edu wdt:P17 wd:Q408.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

@@ -1,0 +1,518 @@
+{
+  "definition": "Broad functional proposals to introduce, expand or substantially redesign high-risk, moonshot, mission/challenge-based research funding or delivery. Includes existing-body reforms, research centres, grant schemes, investment funds, procurement challenges and exploratory adoption of overseas models. Not a count of calls for a new agency, or endorsements of a specific AARPA design.",
+  "review_method": "Corpus-wide expanded keyword screening; analyst review/coding of relevant passages. One submission counted once. Judgement-based and not independently double-coded; reported as an identified minimum, not an official exhaustive policy-support statistic.",
+  "count": 72,
+  "denominator": 392,
+  "percent": 18.4,
+  "categories": {
+    "Explicit ARPA-style body": 3,
+    "Other institutional or operating model": 10,
+    "Funding program or mechanism": 59
+  },
+  "items": [
+    {
+      "number": 6,
+      "respondent": "Jalal Y. A. Khawaldeh",
+      "category": "Funding program or mechanism",
+      "interpretation": "New Australian grand-challenge program.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/6"
+    },
+    {
+      "number": 30,
+      "respondent": "Daniel Getts",
+      "category": "Funding program or mechanism",
+      "interpretation": "Shift to mission-driven R&D and public-private co-investment.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/30"
+    },
+    {
+      "number": 37,
+      "respondent": "Anonymous",
+      "category": "Funding program or mechanism",
+      "interpretation": "New mission-oriented grand-challenge programs.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/37"
+    },
+    {
+      "number": 42,
+      "respondent": "Brad Parsons (Rely Ability)",
+      "category": "Funding program or mechanism",
+      "interpretation": "DARPA-inspired blue-sky high-risk research fund.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/42"
+    },
+    {
+      "number": 55,
+      "respondent": "Anonymous",
+      "category": "Other institutional or operating model",
+      "interpretation": "ARIA-inspired research division inside CSIRO.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/55"
+    },
+    {
+      "number": 61,
+      "respondent": "ZIGER ENERGY SYSTEMS",
+      "category": "Funding program or mechanism",
+      "interpretation": "Decade-long special-purpose national mission funds.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/61"
+    },
+    {
+      "number": 69,
+      "respondent": "MOHAMED SURAJ",
+      "category": "Funding program or mechanism",
+      "interpretation": "Strategic research/innovation investment fund in a mission-led investment proposal.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/69"
+    },
+    {
+      "number": 94,
+      "respondent": "Douglas Robertson",
+      "category": "Other institutional or operating model",
+      "interpretation": "Step-change investment agency, national labs and decadal risk portfolios.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/94"
+    },
+    {
+      "number": 101,
+      "respondent": "Firefly information Services",
+      "category": "Explicit ARPA-style body",
+      "interpretation": "Independent ARPA-E-inspired innovation agency.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/101"
+    },
+    {
+      "number": 104,
+      "respondent": "The Australian Society for Medical Research",
+      "category": "Funding program or mechanism",
+      "interpretation": "Redesign grants for fast failure/iteration and increase high-risk support.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/104"
+    },
+    {
+      "number": 120,
+      "respondent": "Brett Jackson",
+      "category": "Funding program or mechanism",
+      "interpretation": "New long-term strategic research fund and frontier grants for speculative work.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/120"
+    },
+    {
+      "number": 143,
+      "respondent": "Animal-Free Science Advocacy",
+      "category": "Funding program or mechanism",
+      "interpretation": "Dedicated non-animal-model funding stream including high-risk early-stage work.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/143"
+    },
+    {
+      "number": 150,
+      "respondent": "Cruxes Innovation",
+      "category": "Other institutional or operating model",
+      "interpretation": "New sectoral mission-oriented Catalyst Hubs, inspired by Fraunhofer/KAIST.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/150"
+    },
+    {
+      "number": 160,
+      "respondent": "Edith Cowan University",
+      "category": "Funding program or mechanism",
+      "interpretation": "High-risk R&D through startup funds or innovation insurance.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/160"
+    },
+    {
+      "number": 167,
+      "respondent": "Arena Mars",
+      "category": "Other institutional or operating model",
+      "interpretation": "National mission-aligned scale-up platform and mission directors; adjacent to ARPA rather than an ARPA funder.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/167"
+    },
+    {
+      "number": 168,
+      "respondent": "A/Prof Charlie Nave",
+      "category": "Funding program or mechanism",
+      "interpretation": "Catapult/mission-led challenge consortia and patient strategic capital.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/168"
+    },
+    {
+      "number": 170,
+      "respondent": "University of Tasmania",
+      "category": "Funding program or mechanism",
+      "interpretation": "New non-medical mission-based research fund.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/170"
+    },
+    {
+      "number": 174,
+      "respondent": "Australian Grape and Wine Incorporated",
+      "category": "Funding program or mechanism",
+      "interpretation": "Introduce/adopt stage-gated funding and fail-fast mechanisms.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/174"
+    },
+    {
+      "number": 175,
+      "respondent": "Russell Yardley",
+      "category": "Funding program or mechanism",
+      "interpretation": "Mission-oriented public-private funding and shared-risk patient capital.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/175"
+    },
+    {
+      "number": 184,
+      "respondent": "Astralis",
+      "category": "Explicit ARPA-style body",
+      "interpretation": "DARPA/ARIA-like Australian body and risk-tolerant mission mechanisms.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/184"
+    },
+    {
+      "number": 188,
+      "respondent": "Future Energy Exports CRC",
+      "category": "Funding program or mechanism",
+      "interpretation": "Expand targeted proof-of-concept/pilot support for high-risk energy innovations.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/188"
+    },
+    {
+      "number": 189,
+      "respondent": "Macquarie University Innovation, Strategy and Entrepreneurship Research Centre",
+      "category": "Funding program or mechanism",
+      "interpretation": "Broaden targeted mission/challenge-based university-industry grant programs.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/189"
+    },
+    {
+      "number": 195,
+      "respondent": "Institute for Photonics and Advanced Sensing",
+      "category": "Funding program or mechanism",
+      "interpretation": "New mission-driven national challenges program.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/195"
+    },
+    {
+      "number": 196,
+      "respondent": "Australian Pain Solutions Research Alliance",
+      "category": "Funding program or mechanism",
+      "interpretation": "National pain mission under MRFF or a standalone fund.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/196"
+    },
+    {
+      "number": 201,
+      "respondent": "Nucleate Australia",
+      "category": "Explicit ARPA-style body",
+      "interpretation": "Independent AARPA with empowered program managers.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/201"
+    },
+    {
+      "number": 204,
+      "respondent": "ANU Agrifood Innovation Institute",
+      "category": "Funding program or mechanism",
+      "interpretation": "New national crop/community resilience mission with an integrated cross-disciplinary initiative.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/204"
+    },
+    {
+      "number": 207,
+      "respondent": "UNSW AI Institute",
+      "category": "Other institutional or operating model",
+      "interpretation": "Mission-driven national innovation centres focused on translation.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/207"
+    },
+    {
+      "number": 211,
+      "respondent": "Anonymous",
+      "category": "Other institutional or operating model",
+      "interpretation": "Endorses adopting the ARPA model and multidisciplinary national programs without specifying a new agency.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/211"
+    },
+    {
+      "number": 215,
+      "respondent": "Rozetta Institute",
+      "category": "Funding program or mechanism",
+      "interpretation": "Redesign CRC funding for pre-VC high-risk entrepreneurship and sector transformation.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/215"
+    },
+    {
+      "number": 221,
+      "respondent": "Australian Disability Research Alliance",
+      "category": "Funding program or mechanism",
+      "interpretation": "Long-term exploratory grants for high-risk disability research.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/221"
+    },
+    {
+      "number": 225,
+      "respondent": "University of the Sunshine Coast",
+      "category": "Funding program or mechanism",
+      "interpretation": "Shift from broad incentives towards mission-driven direct government investment.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/225"
+    },
+    {
+      "number": 244,
+      "respondent": "University of Western Australia",
+      "category": "Other institutional or operating model",
+      "interpretation": "Independent research funding body, agility and targeted mission-based basic research.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/244"
+    },
+    {
+      "number": 255,
+      "respondent": "Association of Australian Medical Research Institutes",
+      "category": "Funding program or mechanism",
+      "interpretation": "Dedicated high-risk funding stream targeting early inventions.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/255"
+    },
+    {
+      "number": 256,
+      "respondent": "Australian Academy of Technological Sciences and Engineering",
+      "category": "Funding program or mechanism",
+      "interpretation": "New high-risk high-reward moonshot grants.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/256"
+    },
+    {
+      "number": 258,
+      "respondent": "InGeNA ",
+      "category": "Funding program or mechanism",
+      "interpretation": "Multi-year milestone-driven health/genomics missions using DARPA/BARDA examples.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/258"
+    },
+    {
+      "number": 265,
+      "respondent": "Anonymous",
+      "category": "Funding program or mechanism",
+      "interpretation": "More mission-driven deep-tech investment funds; adjacent investment mechanism.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/265"
+    },
+    {
+      "number": 273,
+      "respondent": "Trailblazer for Recycling & Clean Energy (TRaCE)",
+      "category": "Funding program or mechanism",
+      "interpretation": "Expand long-term mission-driven funding for scale-up and deep-tech.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/273"
+    },
+    {
+      "number": 274,
+      "respondent": "UNSW Energy Institute",
+      "category": "Funding program or mechanism",
+      "interpretation": "New integrated energy centre and billion-dollar breakthrough-research allocation.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/274"
+    },
+    {
+      "number": 276,
+      "respondent": "Industry Partners of the Trailblazer for Recycling & Clean Energy (TRaCE)",
+      "category": "Funding program or mechanism",
+      "interpretation": "Expand mission-driven programs and long-term deep-tech grants.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/276"
+    },
+    {
+      "number": 296,
+      "respondent": "One Basin CRC",
+      "category": "Other institutional or operating model",
+      "interpretation": "New mission-driven land/water research institution, authority and funding program.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/296"
+    },
+    {
+      "number": 300,
+      "respondent": "Energy Research Institutes Council for Australia",
+      "category": "Funding program or mechanism",
+      "interpretation": "Billion-dollar energy breakthrough-research allocation and dedicated centre.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/300"
+    },
+    {
+      "number": 307,
+      "respondent": "Engineers Australia",
+      "category": "Funding program or mechanism",
+      "interpretation": "New moonshot-oriented national innovation challenges/competitions.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/307"
+    },
+    {
+      "number": 322,
+      "respondent": "Australasian Research Management Society (ARMS)",
+      "category": "Funding program or mechanism",
+      "interpretation": "Consolidated funding and programmatic management through grand challenges.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/322"
+    },
+    {
+      "number": 333,
+      "respondent": "Nicola Purser from BDO",
+      "category": "Funding program or mechanism",
+      "interpretation": "New challenge/procurement-style SBIR instrument for high-risk collaborations.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/333"
+    },
+    {
+      "number": 334,
+      "respondent": "Anonymous",
+      "category": "Funding program or mechanism",
+      "interpretation": "Expand challenge grants and mission-driven funding.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/334"
+    },
+    {
+      "number": 348,
+      "respondent": "Group of Eight Advancement Network",
+      "category": "Funding program or mechanism",
+      "interpretation": "Government philanthropic matching supporting early-stage/high-risk and mission-based research; adjacent funding instrument.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/348"
+    },
+    {
+      "number": 350,
+      "respondent": "UNSW Canberra",
+      "category": "Other institutional or operating model",
+      "interpretation": "UARC-inspired national-security research organisation.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/350"
+    },
+    {
+      "number": 358,
+      "respondent": "ARC Centre of Excellence in Plants for Space",
+      "category": "Funding program or mechanism",
+      "interpretation": "Large-scale long-term national grand-challenge programs.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/358"
+    },
+    {
+      "number": 363,
+      "respondent": "University of Melbourne",
+      "category": "Funding program or mechanism",
+      "interpretation": "New endowment-style non-medical priority fund supporting high-risk long-term research; also ARIA-inspired translation.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/363"
+    },
+    {
+      "number": 369,
+      "respondent": "WEHI",
+      "category": "Funding program or mechanism",
+      "interpretation": "Dedicated high-risk/blue-sky grants and longer research funding horizons.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/369"
+    },
+    {
+      "number": 375,
+      "respondent": "Safeguarding Australia through Biotechnology Response and Engagement (SABRE) Alliance",
+      "category": "Funding program or mechanism",
+      "interpretation": "New national-security biotechnology fund and expanded DARPA-like challenge programs.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/375"
+    },
+    {
+      "number": 389,
+      "respondent": "Australian Institute of Marine Science (AIMS)",
+      "category": "Funding program or mechanism",
+      "interpretation": "New/expanded challenge-solving sandpit funding; adjacent collaborative instrument.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/389"
+    },
+    {
+      "number": 393,
+      "respondent": "Astronomy Australia Ltd",
+      "category": "Funding program or mechanism",
+      "interpretation": "Recommends considering DARPA/ARIA long-horizon portfolio approaches; exploratory rather than a specific new agency.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/393"
+    },
+    {
+      "number": 397,
+      "respondent": "Phenomics Australia",
+      "category": "Funding program or mechanism",
+      "interpretation": "Combine/align public schemes into long-term mission-based funding and larger grand challenges.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/397"
+    },
+    {
+      "number": 398,
+      "respondent": "Powering Australia",
+      "category": "Funding program or mechanism",
+      "interpretation": "New national grand challenges linking discovery to industry/societal problems.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/398"
+    },
+    {
+      "number": 406,
+      "respondent": "Google",
+      "category": "Funding program or mechanism",
+      "interpretation": "Dedicated AI national missions, grand challenges and foundational-research grants.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/406"
+    },
+    {
+      "number": 411,
+      "respondent": "Dr Cathy Foley",
+      "category": "Other institutional or operating model",
+      "interpretation": "Central program-leader model, DARPA-inspired high-risk management and fast failure.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/411"
+    },
+    {
+      "number": 413,
+      "respondent": "Martin. U Ripple, ANCA Group",
+      "category": "Funding program or mechanism",
+      "interpretation": "A moonshot challenge for every minister/department, modelled on the autonomous-rover challenge.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/413"
+    },
+    {
+      "number": 417,
+      "respondent": "UNSW Sydney",
+      "category": "Funding program or mechanism",
+      "interpretation": "New mission-driven national innovation centres and long-term mission programs.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/417"
+    },
+    {
+      "number": 420,
+      "respondent": "Energy Efficiency Council",
+      "category": "Funding program or mechanism",
+      "interpretation": "New integrated energy R&D centre using US national laboratories as a model.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/420"
+    },
+    {
+      "number": 428,
+      "respondent": "Group of Eight",
+      "category": "Funding program or mechanism",
+      "interpretation": "New MRFF-scale non-medical mission-oriented research fund, alongside a coordinating agency.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/428"
+    },
+    {
+      "number": 433,
+      "respondent": "Queensland University of Technology",
+      "category": "Funding program or mechanism",
+      "interpretation": "Expand BRII for SME challenges and high-risk R&D.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/433"
+    },
+    {
+      "number": 436,
+      "respondent": "Australian Academy of Science",
+      "category": "Funding program or mechanism",
+      "interpretation": "DARPA/SBIR-inspired procurement and capability-building reform; not a new ARPA agency.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/436"
+    },
+    {
+      "number": 437,
+      "respondent": "University of Newcastle",
+      "category": "Funding program or mechanism",
+      "interpretation": "Large mission-driven funding pool, retaining successful programs, plus DARPA-inspired PFRA reform.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/437"
+    },
+    {
+      "number": 438,
+      "respondent": "Australian Information Industry Association",
+      "category": "Funding program or mechanism",
+      "interpretation": "Dedicated mission-focused emerging-technology grants and translational centres.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/438"
+    },
+    {
+      "number": 444,
+      "respondent": "NSW ACT Deputy Vice-Chancellors Research",
+      "category": "Funding program or mechanism",
+      "interpretation": "Advocates national flagship/grand-challenge/mission funding models; broad design rather than a named agency.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/444"
+    },
+    {
+      "number": 447,
+      "respondent": "FinTech Australia",
+      "category": "Funding program or mechanism",
+      "interpretation": "Inclusive mission programs with defined societal challenges.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/447"
+    },
+    {
+      "number": 460,
+      "respondent": "Science & Technology Australia",
+      "category": "Funding program or mechanism",
+      "interpretation": "New $2.5bn moonshot program.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/460"
+    },
+    {
+      "number": 464,
+      "respondent": "The University of Sydney",
+      "category": "Funding program or mechanism",
+      "interpretation": "Mission-directed national research investment and government philanthropic matching.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/464"
+    },
+    {
+      "number": 465,
+      "respondent": "The University of Wollongong",
+      "category": "Funding program or mechanism",
+      "interpretation": "New tranche/stage-gated funding for breakthrough projects and high-risk blue-sky work.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/465"
+    },
+    {
+      "number": 470,
+      "respondent": "The Australian National University",
+      "category": "Funding program or mechanism",
+      "interpretation": "Mission-based long-term research funding and independent bold-research funders.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/470"
+    },
+    {
+      "number": 472,
+      "respondent": "John Cleeland",
+      "category": "Funding program or mechanism",
+      "interpretation": "Department-led DARPA-style challenge projects and competitive processes.",
+      "url": "https://app.converlens.com/industry/strategic-examination-rd-discussion-paper/submission/472"
+    }
+  ]
+}
