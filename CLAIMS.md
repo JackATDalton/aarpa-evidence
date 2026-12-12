@@ -81,9 +81,3 @@ The sentence compares a ten-year window (1981–90, 6.7%) with a five-year windo
 > My own analysis of US patent data found that the share of Australian inventors patenting abroad doubled, from 6.7% in the 1980s to 13.4% in 2011–20, with around 60% of them in the US.
 
 Caveat to keep in any figure note: "Australian-origin" is a proxy. It means an inventor's first patent listed an Australian address. The analysis is unpublished and has not been peer-reviewed.
-
----
-
-## Open items
-
-- **Chart placeholder in paragraph 27** (DARPA funding by performer type compared with Australian research funds) has no dataset in this repository yet.
